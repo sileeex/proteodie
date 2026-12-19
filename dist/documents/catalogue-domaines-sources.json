@@ -1,0 +1,212 @@
+{
+  "schema": "proteodie-catalogue-domaines-1",
+  "reviewed_utc": "2026-10-04",
+  "purpose": "Catalogue exploratoire par sujet ou envie ; aucune indication thérapeutique ni recommandation de stimulation.",
+  "legacy_source": {
+    "path": "[chemin local]",
+    "sha256": "fe41a95372cfeee95571d3141e52a99b6d586431cb5cbc8630d759728791bbbd",
+    "status": "Document fourni par l’utilisateur, examiné statiquement puis données sélectionnées confrontées aux références.",
+    "observations": [
+      "Catalogue 4.1.0 : DMT déjà proposé comme petite molécule liée à INMT/DDC ; pas d’entrée collagène ni cannabinoïdes.",
+      "Rythme régulier indiqué 0,25 s/note ; durées choisies par utilisateur ; aucun profil biologique propre à une cible validé."
+    ]
+  },
+  "domains": [
+    {
+      "id": "collagene",
+      "public_label": "Collagène",
+      "kind": "famille de protéines",
+      "candidate_proteins": [
+        "COL1A1",
+        "COL1A2"
+      ],
+      "explainer": "Le collagène I est assemblé de deux chaînes α1(I) et une chaîne α2(I). Choisir la chaîne et la version de séquence avant la sonification.",
+      "evidence": "identité et assemblage établis",
+      "unsupported": "Une sonification de COL1A1 ou COL1A2 augmente le collagène ou modifie la peau, les tendons ou les os."
+    },
+    {
+      "id": "dmt",
+      "public_label": "DMT",
+      "kind": "petite molécule, non protéique",
+      "candidate_proteins": [
+        "INMT",
+        "DDC"
+      ],
+      "explainer": "INMT et DDC/AADC sont des enzymes biologiquement reliées à une voie étudiée ; leurs mélodies ne sont pas celle de la DMT.",
+      "evidence": "activité in vitro INMT et travaux humains/rat bornés",
+      "unsupported": "Une sonification stimule la DMT, la conscience, les rêves ou un état clinique."
+    },
+    {
+      "id": "endocannabinoides",
+      "public_label": "Système endocannabinoïde",
+      "kind": "système biologique associant protéines et lipides",
+      "candidate_proteins": [
+        "CNR1",
+        "CNR2"
+      ],
+      "nonprotein_examples": [
+        "anandamide / AEA",
+        "2-arachidonoylglycérol / 2-AG"
+      ],
+      "explainer": "CB1 et CB2 sont des récepteurs protéiques ; anandamide et 2-AG sont des lipides, sans séquence d’acides aminés à jouer.",
+      "evidence": "identité des récepteurs et ligands documentée",
+      "unsupported": "Une sonification de CB1/CB2 modifie l’effet des cannabinoïdes ou soulage un symptôme."
+    },
+    {
+      "id": "cytochrome_c",
+      "public_label": "Cytochrome c",
+      "kind": "protéine mitochondriale",
+      "candidate_proteins": [
+        "CYCS"
+      ],
+      "explainer": "CYCS code le cytochrome c humain, transporteur d’électrons mitochondrial. Sa libération dans le cytosol participe à l’apoptose ; ce contexte est distinct de sa fonction respiratoire. La référence complète a 105 aa avec méthionine initiale ; chaîne mature annotée 2–105 (104 aa), avec hème c absent de la simple séquence.",
+      "evidence": "identité et double rôle biologiques documentés",
+      "unsupported": "Une sonification de CYCS augmente l’énergie cellulaire, empêche ou provoque l’apoptose."
+    }
+  ],
+  "rhythm": {
+    "legacy": "0,25 s/note par défaut, durée et motif modifiables par utilisateur",
+    "source_status": "convention musicale choisie, pas rythme biologique calculé",
+    "patent_scope": "Périodes, phrasé, mesures et codons proposés ; aucune règle numérique universelle utilisable seule avec la séquence pour ces sept protéines.",
+    "target_specific_status": "Aucun rythme validé spécifique collagène/DMT/endocannabinoïdes/cytochrome c identifié parmi les sources examinées ; ne pas qualifier une absence universelle de preuve.",
+    "recommended_ui": "Durée régulière choisie pour l’écoute · rythme biologique non déterminé."
+  },
+  "operational": {
+    "verified_sequence_file": "catalogue-sequences.json",
+    "reusable": [
+      "Sept identifiants humains et versions de séquence avec contrôle exact NCBI miroir Swiss-Prot/RefSeq.",
+      "DMT petite molécule ; INMT/DDC protéines associées seulement.",
+      "CNR1/CNR2 récepteurs ; AEA/2-AG lipides."
+    ],
+    "not_reusable_without_new_evidence": [
+      "Cadences, BPM et profils supposés propres à une molécule ou à une envie.",
+      "Libellés « stimulant », « inhibiteur », résultat physiologique ou thérapeutique assignés à ces sujets."
+    ]
+  },
+  "sources": [
+    {
+      "id": "ncbi_col1a1",
+      "title": "NCBI Gene — COL1A1 (Homo sapiens)",
+      "date": "fiche actualisée 2026-09-13",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/1277",
+      "section": "Summary ; NCBI Reference Sequences",
+      "type": "base primaire curée",
+      "supports": "COL1A1 code la chaîne pro-alpha1 du collagène I ; hélice de type I = deux chaînes alpha1 et une alpha2 ; RefSeq NP_000079.2.",
+      "limits": "Une séquence de préproprotéine ne représente pas à elle seule la fibre mature, sa modification et son assemblage."
+    },
+    {
+      "id": "ncbi_col1a2",
+      "title": "NCBI Gene — COL1A2 (Homo sapiens)",
+      "date": "consulté 2026-10-04",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/1278",
+      "section": "Summary ; NCBI Reference Sequences",
+      "type": "base primaire curée",
+      "supports": "COL1A2 code la chaîne pro-alpha2 du collagène I ; RefSeq NP_000080.2.",
+      "limits": "Collagène est une famille ; collagène I comporte plusieurs chaînes."
+    },
+    {
+      "id": "ncbi_inmt",
+      "title": "NCBI Gene — INMT (Homo sapiens)",
+      "date": "fiche actualisée 2026-08-05",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/11185",
+      "section": "Summary ; NCBI Reference Sequences",
+      "type": "base primaire curée",
+      "supports": "INMT code une enzyme N-méthylant notamment la tryptamine ; isoforme 1 RefSeq NP_006765.4.",
+      "limits": "Expression du gène et capacité enzymatique ne mesurent pas une production endogène humaine de DMT."
+    },
+    {
+      "id": "ncbi_ddc",
+      "title": "NCBI Gene — DDC (Homo sapiens)",
+      "date": "consulté 2026-10-04",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/1644",
+      "section": "Summary ; Reference Sequences",
+      "type": "base primaire curée",
+      "supports": "DDC/AADC est une enzyme protéique multi-substrats ; séquence isoforme 1 RefSeq NP_000781.2.",
+      "limits": "L’annotation de DDC ne fait pas de cette enzyme une cible propre au DMT."
+    },
+    {
+      "id": "dean2019",
+      "title": "Dean et al. — Biosynthesis and Extracellular Concentrations of N,N-dimethyltryptamine (DMT) in Mammalian Brain",
+      "date": "2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31249368/",
+      "section": "Abstract ; résultats humains/rat",
+      "type": "étude primaire expérimentale",
+      "supports": "Étudie les transcrits AADC/DDC et INMT dans des tissus cérébraux humains ; les mesures extracellulaires de DMT et l’arrêt cardiaque concernent le rat.",
+      "limits": "Ne démontre pas des concentrations ou effets de DMT dans un cerveau humain vivant, encore moins une action du son."
+    },
+    {
+      "id": "glynos2023",
+      "title": "Glynos et al. — Indolethylamine N-methyltransferase (INMT) is not essential for endogenous tryptamine-dependent methylation activity in rats",
+      "date": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36609666/",
+      "section": "Results ; Discussion",
+      "type": "étude primaire expérimentale",
+      "supports": "INMT humaine recombinante produit NMT et DMT dans des essais in vitro ; chez les rats knock-out Inmt, la méthylation cérébrale/pulmonaire de tryptamine mesurée n’a pas été abolie.",
+      "limits": "N’attribue pas l’ensemble de la synthèse in vivo à INMT et ne valide aucune intervention sonore."
+    },
+    {
+      "id": "ncbi_cnr",
+      "title": "NCBI PubChem Protein Target — CNR1/CB1 et CNR2/CB2 humains",
+      "date": "fiches actualisées 2026-09",
+      "urls": [
+        "https://pubchem.ncbi.nlm.nih.gov/protein/P21554",
+        "https://pubchem.ncbi.nlm.nih.gov/protein/P34972"
+      ],
+      "section": "Description ; Identifiers ; RefSeq",
+      "type": "base primaire curée",
+      "supports": "CNR1 et CNR2 codent des récepteurs protéiques cannabinoïdes ; accès P21554 et P34972 ; liens RefSeq respectifs NP_001153698.1 et NP_001832.1.",
+      "limits": "Les ligands cannabinoïdes et endocannabinoïdes sont des molécules distinctes des séquences de ces récepteurs."
+    },
+    {
+      "id": "devane1992",
+      "title": "Devane et al. — Isolation and structure of a brain constituent that binds to the cannabinoid receptor",
+      "date": "1992",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1470919/",
+      "section": "Abstract",
+      "type": "étude primaire expérimentale",
+      "supports": "Identifie l’anandamide (arachidonyléthanolamide), dérivé lipidique, par analyses chimiques et liaison au récepteur.",
+      "limits": "Identification du ligand ; aucun son ni effet d’écoute testé."
+    },
+    {
+      "id": "mechoulam1995",
+      "title": "Mechoulam et al. — Identification of an endogenous 2-monoglyceride, present in canine gut, that binds to cannabinoid receptors",
+      "date": "1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7605349/",
+      "section": "Abstract",
+      "type": "étude primaire expérimentale",
+      "supports": "Identifie le 2-AG dans l’intestin canin et sa liaison à CB1/CB2 dans des cellules transfectées.",
+      "limits": "Le prélèvement initial est canin et les tests de liaison ne démontrent aucun effet de protéodie."
+    },
+    {
+      "id": "sternheimer_fr",
+      "title": "Sternheimer — brevet FR2691976A1",
+      "date": "publication 1993",
+      "url": "https://patents.google.com/patent/FR2691976A1/fr",
+      "section": "Description, opérations de décodage 1 à 4 (périodes, durées, style rythmique)",
+      "type": "brevet, méthode proposée",
+      "supports": "Le brevet décrit une interprétation de périodes, phrasé, mesures et usage des codons pour fixer les durées ; la seule table de hauteurs ne calcule pas le rythme.",
+      "limits": "Un brevet ne démontre pas efficacité biologique ; aucune partition validée de COL1A1/COL1A2, INMT/DDC, CNR1/CNR2 n’a été trouvée dans les sources examinées."
+    },
+    {
+      "id": "ncbi_cycs",
+      "title": "NCBI Gene — CYCS cytochrome c somatique (Homo sapiens)",
+      "date": "fiche actualisée 2026-09-13",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/54205",
+      "section": "Summary ; NCBI Reference Sequences",
+      "type": "base primaire curée",
+      "supports": "CYCS code un cytochrome c humain, transporteur d’électrons mitochondrial et protéine impliquée dans l’initiation de l’apoptose ; RefSeq NP_061820.1. Le miroir Swiss-Prot NCBI P99999.2 annote la chaîne mature en 2–105 et un hème c covalent.",
+      "limits": "Le même nom couvre deux contextes cellulaires distincts ; la séquence ne contient ni cofacteur hème ni état de localisation.",
+      "feature_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=P99999&rettype=gp&retmode=text"
+    },
+    {
+      "id": "liu1996",
+      "title": "Liu et al. — Induction of apoptotic program in cell-free extracts: requirement for dATP and cytochrome c",
+      "date": "1996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8689682/",
+      "section": "Abstract",
+      "type": "étude primaire expérimentale",
+      "supports": "Montre dans des extraits acellulaires le rôle du cytochrome c avec le dATP dans l’initiation d’un programme apoptotique.",
+      "limits": "Expérience en extraits, non effet d’un signal sonore ni réglage rythmique de CYCS."
+    }
+  ]
+}

@@ -1,0 +1,1128 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q06602",
+  "secondaryAccessions": [
+    "P11525",
+    "P11526"
+  ],
+  "uniProtkbId": "APD73_APIME",
+  "entryAudit": {
+    "firstPublicDate": "1994-06-01",
+    "lastAnnotationUpdateDate": "2026-09-02",
+    "lastSequenceUpdateDate": "1994-06-01",
+    "entryVersion": 91,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 4.0,
+  "organism": {
+    "scientificName": "Apis mellifera",
+    "commonName": "Honeybee",
+    "taxonId": 7460,
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Ecdysozoa",
+      "Arthropoda",
+      "Altocrustacea",
+      "Allotriocarida",
+      "Hexapoda",
+      "Insecta",
+      "Pterygota",
+      "Neoptera",
+      "Eumetabola",
+      "Endopterygota",
+      "Hymenoptera",
+      "Apocrita",
+      "Aculeata",
+      "Apoidea",
+      "Anthophila",
+      "Apidae",
+      "Apis"
+    ]
+  },
+  "proteinExistence": "1: Evidence at protein level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "value": "Apidaecins type 73"
+      }
+    },
+    "contains": [
+      {
+        "recommendedName": {
+          "fullName": {
+            "value": "Apidaecin"
+          }
+        }
+      },
+      {
+        "recommendedName": {
+          "fullName": {
+            "value": "Apidaecin-1B"
+          }
+        },
+        "alternativeNames": [
+          {
+            "fullName": {
+              "value": "Apidaecin IB"
+            }
+          }
+        ]
+      },
+      {
+        "recommendedName": {
+          "fullName": {
+            "value": "Apidaecin-1A"
+          }
+        },
+        "alternativeNames": [
+          {
+            "fullName": {
+              "value": "Apidaecin IA"
+            }
+          }
+        ]
+      }
+    ],
+    "flag": "Fragment,Precursor"
+  },
+  "genes": [
+    {
+      "geneName": {
+        "value": "APID73"
+      }
+    }
+  ],
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "2676519"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "7929322"
+            }
+          ],
+          "value": "Apidaecins have bactericidal activity; predominantly against Gram-negative bacteria (PubMed:2676519, PubMed:7929322). They seem to interfere with cell propagation (PubMed:2676519)"
+        }
+      ],
+      "commentType": "FUNCTION"
+    },
+    {
+      "commentType": "SUBCELLULAR LOCATION",
+      "subcellularLocations": [
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "2676519"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "7929322"
+              }
+            ],
+            "value": "Secreted",
+            "id": "SL-0243"
+          }
+        }
+      ]
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Apidaecin-1B",
+      "method": "MALDI",
+      "molWeight": 2110.0,
+      "molWeightError": 0.0,
+      "note": "Apidaecin-1B.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "7929322"
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Belongs to the apidaecin family"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    }
+  ],
+  "features": [
+    {
+      "type": "Signal",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "OUTSIDE"
+        },
+        "end": {
+          "value": 18,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ]
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 19,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 41,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "2676519"
+        }
+      ],
+      "featureId": "PRO_0000004928"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 42,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 59,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1B",
+      "featureId": "PRO_0000004929"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 62,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 69,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004930"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 70,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 87,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1B",
+      "featureId": "PRO_0000004931"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 90,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 97,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004932"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 98,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 115,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin",
+      "featureId": "PRO_0000004933"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 118,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 125,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004934"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 126,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 143,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1B",
+      "featureId": "PRO_0000004935"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 146,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 153,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004936"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 154,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 171,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin",
+      "featureId": "PRO_0000004937"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 174,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 181,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004938"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 182,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 199,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1B",
+      "featureId": "PRO_0000004939"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 202,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 209,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004940"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 210,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 227,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1B",
+      "featureId": "PRO_0000004941"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 230,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 237,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureId": "PRO_0000004942"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 238,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 255,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1B",
+      "featureId": "PRO_0000004943"
+    },
+    {
+      "type": "Propeptide",
+      "location": {
+        "start": {
+          "value": 258,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 265,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "2676519"
+        }
+      ],
+      "featureId": "PRO_0000004944"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 266,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 283,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Apidaecin-1A",
+      "featureId": "PRO_0000004945"
+    },
+    {
+      "type": "Region",
+      "location": {
+        "start": {
+          "value": 19,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 283,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Disordered",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Compositional bias",
+      "location": {
+        "start": {
+          "value": 273,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 283,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Pro residues",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Non-terminal residue",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1,
+          "modifier": "EXACT"
+        }
+      },
+      "description": ""
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 245,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 247,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "8RPY"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-0002",
+      "category": "Technical term",
+      "name": "3D-structure"
+    },
+    {
+      "id": "KW-0044",
+      "category": "Molecular function",
+      "name": "Antibiotic"
+    },
+    {
+      "id": "KW-0929",
+      "category": "Molecular function",
+      "name": "Antimicrobial"
+    },
+    {
+      "id": "KW-0165",
+      "category": "PTM",
+      "name": "Cleavage on pair of basic residues"
+    },
+    {
+      "id": "KW-0903",
+      "category": "Technical term",
+      "name": "Direct protein sequencing"
+    },
+    {
+      "id": "KW-0391",
+      "category": "Biological process",
+      "name": "Immunity"
+    },
+    {
+      "id": "KW-0399",
+      "category": "Biological process",
+      "name": "Innate immunity"
+    },
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0677",
+      "category": "Domain",
+      "name": "Repeat"
+    },
+    {
+      "id": "KW-0964",
+      "category": "Cellular component",
+      "name": "Secreted"
+    },
+    {
+      "id": "KW-0732",
+      "category": "Domain",
+      "name": "Signal"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "8467807",
+        "citationType": "journal article",
+        "authors": [
+          "Casteels-Josson K.",
+          "Capaci T.",
+          "Casteels P.",
+          "Tempst P."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "8467807"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1002/j.1460-2075.1993.tb05801.x"
+          }
+        ],
+        "title": "Apidaecin multipeptide precursor structure: a putative mechanism for amplification of the insect antibacterial response.",
+        "publicationDate": "1993",
+        "journal": "EMBO J.",
+        "firstPage": "1569",
+        "lastPage": "1578",
+        "volume": "12"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ]
+    },
+    {
+      "referenceNumber": 2,
+      "citation": {
+        "id": "2676519",
+        "citationType": "journal article",
+        "authors": [
+          "Casteels P.",
+          "Ampe C.",
+          "Jacobs F.",
+          "Vaeck M.",
+          "Tempst P."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "2676519"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1002/j.1460-2075.1989.tb08368.x"
+          }
+        ],
+        "title": "Apidaecins: antibacterial peptides from honeybees.",
+        "publicationDate": "1989",
+        "journal": "EMBO J.",
+        "firstPage": "2387",
+        "lastPage": "2391",
+        "volume": "8"
+      },
+      "referencePositions": [
+        "PROTEIN SEQUENCE OF 42-59 AND 266-283",
+        "FUNCTION",
+        "SUBCELLULAR LOCATION"
+      ],
+      "referenceComments": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "7929322"
+            }
+          ],
+          "value": "Hemolymph",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 3,
+      "citation": {
+        "id": "7929322",
+        "citationType": "journal article",
+        "authors": [
+          "Casteels P.",
+          "Romagnolo J.",
+          "Castle M.",
+          "Casteels-Josson K.",
+          "Erdjument-Bromage H.",
+          "Tempst P."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "7929322"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/s0021-9258(18)47165-7"
+          }
+        ],
+        "title": "Biodiversity of apidaecin-type peptide antibiotics. Prospects of manipulating the antibacterial spectrum and combating acquired resistance.",
+        "publicationDate": "1994",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "26107",
+        "lastPage": "26115",
+        "volume": "269"
+      },
+      "referencePositions": [
+        "FUNCTION OF APIDAECIN-1B",
+        "SUBCELLULAR LOCATION",
+        "MASS SPECTROMETRY"
+      ],
+      "referenceComments": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "7929322"
+            }
+          ],
+          "value": "Hemolymph",
+          "type": "TISSUE"
+        }
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "X72577",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "CAA51169.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "PIR",
+      "id": "S06675",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "S06675"
+        }
+      ]
+    },
+    {
+      "database": "PIR",
+      "id": "S35332",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "S35332"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4E81",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C/D=268-279"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RPY",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.64 A"
+        },
+        {
+          "key": "Chains",
+          "value": "y/z=239-255"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RPZ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.44 A"
+        },
+        {
+          "key": "Chains",
+          "value": "x/y/z=239-255"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQ0",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.44 A"
+        },
+        {
+          "key": "Chains",
+          "value": "x/y/z=239-255"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQ2",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.44 A"
+        },
+        {
+          "key": "Chains",
+          "value": "x/y/z=239-255"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "4E81",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "8RPY",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "8RPZ",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "8RQ0",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "8RQ2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "Q06602",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-19426",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-19427",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-19428",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-19429",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "Q06602",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "7460.Q06602",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PaxDb",
+      "id": "7460-Q06602",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EnsemblMetazoa",
+      "id": "NM_001011613",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "NP_001011613"
+        },
+        {
+          "key": "GeneId",
+          "value": "GeneID_406140"
+        }
+      ]
+    },
+    {
+      "database": "InParanoid",
+      "id": "Q06602",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EvolutionaryTrace",
+      "id": "Q06602",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000005203",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Unplaced"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005576",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:extracellular region"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "EXP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "2676519"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "7929322"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR004828",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Apidaecin"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF00807",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Apidaecin"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "database": "PRINTS",
+      "id": "PR01217",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PRICHEXTENSN"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "KNFALAILVVTFVVAVFGNTNLDPPTRPTRLRREAKPEAEPGNNRPVYIPQPRPPHPRLRREAEPEAEPGNNRPVYIPQPRPPHPRLRREAELEAEPGNNRPVYISQPRPPHPRLRREAEPEAEPGNNRPVYIPQPRPPHPRLRREAELEAEPGNNRPVYISQPRPPHPRLRREAEPEAEPGNNRPVYIPQPRPPHPRLRREAEPEAEPGNNRPVYIPQPRPPHPRLRREAEPEAEPGNNRPVYIPQPRPPHPRLRREAKPEAKPGNNRPVYIPQPRPPHPRI",
+    "length": 283,
+    "molWeight": 32695,
+    "crc64": "4EA5FEDECD5E142B",
+    "md5": "02909D249725572C31FB40060DD283E5"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 1,
+      "SUBCELLULAR LOCATION": 1,
+      "MASS SPECTROMETRY": 1,
+      "SIMILARITY": 1
+    },
+    "countByFeatureType": {
+      "Signal": 1,
+      "Propeptide": 9,
+      "Peptide": 9,
+      "Region": 1,
+      "Compositional bias": 1,
+      "Non-terminal residue": 1,
+      "Helix": 1
+    },
+    "uniParcId": "UPI0000125BD3"
+  }
+}

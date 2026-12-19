@@ -1,0 +1,171 @@
+{
+  "title": "Écoute et fidélité acoustique des sonifications Protéodie",
+  "checked_at": "2026-10-04",
+  "scope": "Recherche documentaire pour choix DSP et rédaction de l'interface ; aucun modèle de Mac, enceinte ou pièce n'a été mesuré.",
+  "local_evidence": [
+    "methode-sources.json et lecture-documents.txt : tables FR/US, statut revendicatif du rythme et du timbre",
+    "analyse-audio.json, analyse-audio.txt et MT2-comparaison.csv : comparaison spectrale MT2/P49286, sans inférence biologique"
+  ],
+  "conclusion": "On peut rendre l'écoute plus douce en modifiant la forme d'onde, les amplitudes des harmoniques, l'enveloppe et le niveau, tout en conservant la fréquence fondamentale nominale de chaque événement. La chaîne de sortie et la pièce changent la pression acoustique et sa balance spectrale ; une sortie correctement cadencée ne transpose pas normalement les notes. Sans mesure au point d'écoute, aucune exactitude acoustique ne peut être garantie.",
+  "critical_distinctions": [
+    {
+      "topic": "hauteur contre timbre",
+      "claim": "Le code de résidu fixe un MIDI/f0 nominal ; l'oscillateur et ses harmoniques, leur intensité relative et l'enveloppe modifient surtout la couleur et l'attaque. Une fondamentale atténuée peut devenir difficile à mesurer ou percevoir, même si le f0 assigné n'a pas changé.",
+      "boundary": "Éviter detune, vibrato, transpose, varispeed, échantillons désaccordés et accompagnements si l'objectif est une hauteur de référence mesurable."
+    },
+    {
+      "topic": "brevet contre adaptation d'écoute",
+      "claim": "FR2691976A1 fixe des notes tempérées en première approximation, puis propose une analyse de périodicité, de phrasé et de répartition d'harmoniques propre à la molécule.",
+      "boundary": "Un préréglage doux arbitraire conserve le mapping des hauteurs mais n'est pas la reconstruction complète du timbre/rythme revendiquée par le brevet, ni un effet biologique démontré."
+    },
+    {
+      "topic": "sortie Mac et enceinte",
+      "claim": "Le volume, l'égalisation, la directivité de l'enceinte et les réflexions de la pièce peuvent modifier le niveau et le spectre au point d'écoute ; une conversion de taux d'échantillonnage normale conserve la durée et la hauteur nominales.",
+      "boundary": "Le modèle du Mac et l'enceinte sont inconnus ; la page web ne connaît ni leur réponse acoustique ni les traitements DSP externes. Elle ne peut certifier une fréquence émise en air sans boucle de mesure avec microphone adapté."
+    },
+    {
+      "topic": "formats et transmission",
+      "claim": "Un WAV explicitement PCM peut conserver les échantillons exportés ; le conteneur WAV seul ne prouve pas du PCM. MP3 et les codecs Bluetooth usuels sont avec pertes : le signal reçu n'est pas identique échantillon par échantillon. Mono et stéréo ne changent pas, en eux-mêmes, le code des notes.",
+      "boundary": "Le canal Bluetooth exact dépend de la paire d'appareils ; une écoute peut garder le pitch nominal sans être bit-perfect. Une stéréo en opposition de phase risque une annulation au repli mono."
+    }
+  ],
+  "bounded_product_options": [
+    {
+      "priority": 1,
+      "option": "Référence sèche",
+      "implementation_boundary": "Conserver une piste monophonique in-phase et un WAV PCM sans effets, avec événements MIDI, fréquences calculées et horodatages issus du même projet. Afficher le diapason, le mapping, le tempo et la version du moteur.",
+      "verification": "Comparer les événements numériques et les f0 du WAV avant toute lecture par une enceinte ; ce test ne calibre pas l'air."
+    },
+    {
+      "priority": 2,
+      "option": "Profils d'écoute doux",
+      "implementation_boundary": "Proposer quelques choix de forme d'onde ou d'harmoniques entiers, avec attaque/relâchement lissés et niveau plafonné, sans detune ni transposition. Éviter que les queues masquent les notes suivantes. N'appliquer l'EQ qu'à la copie d'écoute, jamais aux données MIDI/f0 de référence.",
+      "verification": "Test hors ligne : mêmes positions, MIDI, f0 et durées entre profils ; absence d'écrêtage numérique ; écouter plusieurs fragments à niveau comparable. « Plus agréable » reste subjectif."
+    },
+    {
+      "priority": 3,
+      "option": "Comparaison A/B et traçabilité",
+      "implementation_boundary": "Basculer sur le même fragment entre référence et profil doux ; enregistrer identifiant du profil, paramètres de synthèse et format d'export séparément de la table des notes. Indiquer explicitement si tempo, articulation ou registre ont été modifiés.",
+      "verification": "Le test d'écoute renseigne sur la préférence et l'intelligibilité, pas sur la fréquence réellement émise par l'enceinte ni sur un effet biologique."
+    }
+  ],
+  "ui_copy": [
+    "Mêmes notes, son plus doux.",
+    "Les Hz affichés sont calculés dans l'application, pas mesurés à la sortie de l'enceinte.",
+    "Le timbre change la couleur du son ; la hauteur assignée reste identique.",
+    "Écoutez la référence et le profil doux sur le même fragment.",
+    "Le choix d'écoute n'est pas une preuve d'effet sur une protéine ou sur la santé."
+  ],
+  "sources": [
+    {
+      "id": "fr_patent",
+      "type": "brevet primaire",
+      "title": "FR2691976A1 — Procédé de régulation épigénétique de la biosynthèse des protéines par résonance d'échelle",
+      "date": "1993",
+      "url": "https://patents.google.com/patent/FR2691976A1/fr",
+      "section": "Description II, étapes 1–5 et revendication 1, notamment lignes 142–168 et 210–211",
+      "supports": "Table tempérée, la grave 220 Hz, périodes/phrases, durées et recherche de timbre par harmonique ; l'octave/quarte/quinte à II.2 concerne la recherche de répétitions harmoniques, pas l'autorisation de déplacer silencieusement la sortie d'une octave.",
+      "limits": "Texte revendicatif et exemples, pas preuve d'efficacité ; ne donne aucun préréglage DSP doux validé ni réponse d'un appareil."
+    },
+    {
+      "id": "w3c_webaudio",
+      "type": "standard technique",
+      "title": "Web Audio API, W3C Recommendation",
+      "date": "2021-06-17",
+      "url": "https://www.w3.org/TR/webaudio-1.0/",
+      "section": "§1.26 OscillatorNode ; §1.28 PeriodicWave ; §1.13 BiquadFilterNode ; §1.2 AudioContext",
+      "supports": "Fréquence de l'oscillateur indépendante du choix de forme d'onde ; composantes harmoniques d'une PeriodicWave ; réponse en amplitude/phase des filtres numériques ; fréquence d'échantillonnage du contexte.",
+      "limits": "Spécifie le traitement dans le navigateur, pas la réponse de l'enceinte ou de la pièce."
+    },
+    {
+      "id": "timbre_experiment",
+      "type": "étude expérimentale primaire",
+      "title": "Hailstone et al., It's not what you play, it's how you play it: Timbre affects perception of emotion in music",
+      "date": "2009",
+      "url": "https://journals.sagepub.com/doi/10.1080/17470210902765957",
+      "section": "Expériences 1–2, stimuli à hauteur/rythme/tempo contrôlés et timbres modifiés",
+      "supports": "Changer l'instrument ou les propriétés spectrales/temporelles peut changer l'impression affective sans changer le f0 des stimuli.",
+      "limits": "Ne classe pas nos préréglages comme universellement agréables et n'étudie aucune protéodie ni réponse biologique."
+    },
+    {
+      "id": "speaker_room_experiment",
+      "type": "étude acoustique primaire",
+      "title": "San Martín et al., Impulse source versus dodecahedral loudspeaker for measuring parameters derived from the impulse response in room acoustics",
+      "date": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23862805/",
+      "section": "Résumé et mesures d'enceintes en auditoriums, Journal of the Acoustical Society of America 134:275–284",
+      "supports": "La réponse en fréquence et la directivité des enceintes limitent une mesure acoustique dans une salle.",
+      "limits": "Ne quantifie pas le Mac ou l'enceinte de l'utilisateur."
+    },
+    {
+      "id": "apple_audio_midi",
+      "type": "documentation constructeur",
+      "title": "Apple, Audio Devices window of Audio MIDI Setup on Mac",
+      "date": "consulté 2026-10-04 ; page évolutive",
+      "url": "https://support.apple.com/en-ca/guide/audio-midi-setup/ams1010/mac",
+      "section": "Audio device options : Format, Volume sliders, Configure Speakers",
+      "supports": "Le périphérique choisi a des paramètres de taux d'échantillonnage, profondeur, volume et canaux qui varient selon le matériel.",
+      "limits": "Ne donne pas une courbe de réponse universelle des haut-parleurs de Mac."
+    },
+    {
+      "id": "apple_sample_rate",
+      "type": "documentation constructeur",
+      "title": "Apple, AVAudioConverter et conversion du taux d'échantillonnage",
+      "date": "TN3136 publiée 2023-01-10",
+      "url": "https://developer.apple.com/documentation/technotes/tn3136-avaudioconverter-performing-sample-rate-conversions",
+      "section": "Overview et Revision History",
+      "supports": "Apple décrit une conversion PCM entre taux d'échantillonnage. Une conversion correctement paramétrée conserve durée et hauteur nominales par définition du rééchantillonnage.",
+      "limits": "La conservation de hauteur est une inférence technique, pas une mesure faite par Apple sur notre chaîne navigateur/enceinte."
+    },
+    {
+      "id": "microsoft_wav",
+      "type": "documentation de format officielle",
+      "title": "Microsoft, WAVEFORMATEX",
+      "date": "consulté 2026-10-04 ; page évolutive",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatex",
+      "section": "wFormatTag, nChannels, nSamplesPerSec et Remarks",
+      "supports": "WAV/WAVE peut porter du PCM mono ou stéréo et des formats non PCM ; le nom de fichier seul ne certifie pas l'absence de pertes.",
+      "limits": "Ne garantit pas la fidélité des enceintes."
+    },
+    {
+      "id": "fraunhofer_mp3",
+      "type": "publication de l'équipe créatrice du codec",
+      "title": "Brandenburg, MP3 and AAC Explained, Fraunhofer IIS",
+      "date": "1999",
+      "url": "https://www.iis.fraunhofer.de/content/dam/iis/de/doc/ame/conference/AES-17-Conference_mp3-and-AAC-explained_AES17.pdf",
+      "section": "§1 High Quality Audio Coding, pp. 1–2",
+      "supports": "Le codage perceptuel MP3/AAC est avec pertes ; les échantillons décodés ne reproduisent pas bit à bit l'entrée.",
+      "limits": "Ne conclut pas qu'une note change nécessairement de hauteur après compression."
+    },
+    {
+      "id": "bluetooth_a2dp",
+      "type": "spécification officielle",
+      "title": "Bluetooth SIG, Advanced Audio Distribution Profile 1.3.2",
+      "date": "version 1.3.2 ; page consultée 2026-10-04",
+      "url": "https://www.bluetooth.com/specifications/specs/advanced-audio-distribution-profile-1-3-2/",
+      "section": "Profile documents et codec SBC ; annexes de conformité",
+      "supports": "La diffusion Bluetooth A2DP passe par une négociation de profil/codec ; SBC fait partie du profil.",
+      "limits": "Ne révèle pas quel codec un Mac et une enceinte donnés utiliseront ni leur réponse acoustique."
+    },
+    {
+      "id": "apple_bluetooth_lossless",
+      "type": "documentation constructeur",
+      "title": "Apple, About lossless audio in Apple Music",
+      "date": "consulté 2026-10-04 ; page évolutive",
+      "url": "https://support.apple.com/en-us/118295",
+      "section": "FAQ : Can I listen to lossless audio using Bluetooth?",
+      "supports": "Apple précise que les connexions Bluetooth ordinaires ne transportent pas l'audio sans pertes ; l'écoute reste possible.",
+      "limits": "Article Apple Music, pas essai de notre application ni inventaire exhaustif des technologies radio propriétaires."
+    },
+    {
+      "id": "w3c_media_capture",
+      "type": "standard technique",
+      "title": "W3C, Media Capture and Streams",
+      "date": "consulté 2026-10-04 ; standard évolutif",
+      "url": "https://www.w3.org/TR/mediacapture-streams/",
+      "section": "getUserMedia et Privacy and Security Considerations",
+      "supports": "Une mesure par microphone web nécessite un accès consenti au microphone ; le rendu Web Audio seul ne mesure pas le champ acoustique.",
+      "limits": "Même avec permission, un microphone non étalonné et une pièce inconnue ne permettent pas une calibration exacte."
+    }
+  ]
+}

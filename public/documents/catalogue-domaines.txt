@@ -1,0 +1,43 @@
+CATALOGUE PAR SUJET — NOTE DE RECHERCHE (04/10/2026)
+
+Décision : proposer des portes d’entrée documentaires, puis un choix explicite de protéine humaine/version. Aucun sujet ni envie ne détermine une protéine, une table A/B ou un rythme thérapeutique.
+
+Collagène — COL1A1 et COL1A2 codent les chaînes α1(I) et α2(I) du collagène I (2:1). Leurs séquences de précurseur peuvent être jouées séparément ; cela ne représente pas l’assemblage, les modifications de maturation ni un effet sur la synthèse.
+DMT — petite molécule. INMT et DDC/AADC sont des enzymes de la voie étudiée, non une « séquence DMT ». La capacité in vitro de l’INMT et les données humaines/rat ne prouvent ni production humaine mesurée dans ce cadre ni effet du son.
+Système endocannabinoïde — CNR1/CB1 et CNR2/CB2 sont des récepteurs protéiques. Anandamide et 2-AG sont des lipides sans séquence protéique. Aucun effet sonore sur leur signalisation n’est établi.
+Cytochrome c — CYCS est une protéine mitochondriale de transfert d’électrons ; sa libération dans le cytosol participe séparément à l’apoptose. La référence complète de 105 aa inclut la méthionine initiale ; NCBI annote la chaîne mature 2–105 (104 aa) et un hème c covalent. La séquence seule ne code ni hème, ni localisation, ni effet sur ces processus.
+
+Rythme : le fichier père propose 0,25 s par note régulière et des durées choisies par utilisateur ; il les qualifie de rythme musical non biologique. Le brevet demande aussi périodes, phrasé et codons. Aucune partition ou règle de tempo propre à ces sujets, y compris CYCS, n’a été identifiée dans les sources ci-dessous. Affichage conseillé : « Durée régulière choisie pour l’écoute ; rythme biologique non déterminé. »
+
+Séquences utilisables : les sept chaînes humaines dans catalogue-sequences.json sont sourcées à NCBI EFetch, chaque séquence Swiss-Prot miroir est strictement identique au RefSeq apparié (SHA-256 et version enregistrés). UniProt REST a répondu HTTP 502 lors de l’essai groupé ; aucune vérification directe du REST n’est revendiquée. Les séquences INMT (263 aa) et DDC (480 aa) embarquées dans les objets JSON du fichier père ont ensuite été extraites statiquement et comparées caractère par caractère : elles sont identiques aux références ci-dessus. Preuve : verification/lab43-sequences-comparees.json.
+
+Sources primaires (portée et limite) :
+1. NCBI Gene — COL1A1 (Homo sapiens) (fiche actualisée 2026-09-13) — https://www.ncbi.nlm.nih.gov/gene/1277
+   COL1A1 code la chaîne pro-alpha1 du collagène I ; hélice de type I = deux chaînes alpha1 et une alpha2 ; RefSeq NP_000079.2. Limite : Une séquence de préproprotéine ne représente pas à elle seule la fibre mature, sa modification et son assemblage.
+2. NCBI Gene — COL1A2 (Homo sapiens) (consulté 2026-10-04) — https://www.ncbi.nlm.nih.gov/gene/1278
+   COL1A2 code la chaîne pro-alpha2 du collagène I ; RefSeq NP_000080.2. Limite : Collagène est une famille ; collagène I comporte plusieurs chaînes.
+3. NCBI Gene — INMT (Homo sapiens) (fiche actualisée 2026-08-05) — https://www.ncbi.nlm.nih.gov/gene/11185
+   INMT code une enzyme N-méthylant notamment la tryptamine ; isoforme 1 RefSeq NP_006765.4. Limite : Expression du gène et capacité enzymatique ne mesurent pas une production endogène humaine de DMT.
+4. NCBI Gene — DDC (Homo sapiens) (consulté 2026-10-04) — https://www.ncbi.nlm.nih.gov/gene/1644
+   DDC/AADC est une enzyme protéique multi-substrats ; séquence isoforme 1 RefSeq NP_000781.2. Limite : L’annotation de DDC ne fait pas de cette enzyme une cible propre au DMT.
+5. Dean et al. — Biosynthesis and Extracellular Concentrations of N,N-dimethyltryptamine (DMT) in Mammalian Brain (2019) — https://pubmed.ncbi.nlm.nih.gov/31249368/
+   Étudie les transcrits AADC/DDC et INMT dans des tissus cérébraux humains ; les mesures extracellulaires de DMT et l’arrêt cardiaque concernent le rat. Limite : Ne démontre pas des concentrations ou effets de DMT dans un cerveau humain vivant, encore moins une action du son.
+6. Glynos et al. — Indolethylamine N-methyltransferase (INMT) is not essential for endogenous tryptamine-dependent methylation activity in rats (2023) — https://pubmed.ncbi.nlm.nih.gov/36609666/
+   INMT humaine recombinante produit NMT et DMT dans des essais in vitro ; chez les rats knock-out Inmt, la méthylation cérébrale/pulmonaire de tryptamine mesurée n’a pas été abolie. Limite : N’attribue pas l’ensemble de la synthèse in vivo à INMT et ne valide aucune intervention sonore.
+7. NCBI PubChem Protein Target — CNR1/CB1 et CNR2/CB2 humains (fiches actualisées 2026-09) — https://pubchem.ncbi.nlm.nih.gov/protein/P21554, https://pubchem.ncbi.nlm.nih.gov/protein/P34972
+   CNR1 et CNR2 codent des récepteurs protéiques cannabinoïdes ; accès P21554 et P34972 ; liens RefSeq respectifs NP_001153698.1 et NP_001832.1. Limite : Les ligands cannabinoïdes et endocannabinoïdes sont des molécules distinctes des séquences de ces récepteurs.
+8. Devane et al. — Isolation and structure of a brain constituent that binds to the cannabinoid receptor (1992) — https://pubmed.ncbi.nlm.nih.gov/1470919/
+   Identifie l’anandamide (arachidonyléthanolamide), dérivé lipidique, par analyses chimiques et liaison au récepteur. Limite : Identification du ligand ; aucun son ni effet d’écoute testé.
+9. Mechoulam et al. — Identification of an endogenous 2-monoglyceride, present in canine gut, that binds to cannabinoid receptors (1995) — https://pubmed.ncbi.nlm.nih.gov/7605349/
+   Identifie le 2-AG dans l’intestin canin et sa liaison à CB1/CB2 dans des cellules transfectées. Limite : Le prélèvement initial est canin et les tests de liaison ne démontrent aucun effet de protéodie.
+10. Sternheimer — brevet FR2691976A1 (publication 1993) — https://patents.google.com/patent/FR2691976A1/fr
+   Le brevet décrit une interprétation de périodes, phrasé, mesures et usage des codons pour fixer les durées ; la seule table de hauteurs ne calcule pas le rythme. Limite : Un brevet ne démontre pas efficacité biologique ; aucune partition validée de COL1A1/COL1A2, INMT/DDC, CNR1/CNR2 n’a été trouvée dans les sources examinées.
+
+11. NCBI Gene — CYCS (2026) — https://www.ncbi.nlm.nih.gov/gene/54205
+   Transport électronique et rôle distinct dans l’apoptose ; miroir Swiss-Prot P99999.2 : chaîne mature 2–105 et hème c. Aucune inférence sonore.
+12. Liu et al., Cell (1996) — https://pubmed.ncbi.nlm.nih.gov/8689682/
+   Cytochrome c et dATP requis pour l’apoptose en extraits acellulaires ; aucun tempo, aucune intervention sonore.
+
+Libellés UI courts : « Explorer une protéine liée au sujet » ; « Molécule sans séquence protéique » ; « Lien biologique documenté, effet de l’écoute non établi » ; « Durée musicale choisie ».
+
+Aucun conseil de traitement, de stimulation ou de consommation ne découle de ce catalogue.

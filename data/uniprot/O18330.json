@@ -1,0 +1,4308 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "O18330",
+  "secondaryAccessions": [
+    "C6K481",
+    "Q548D6"
+  ],
+  "uniProtkbId": "MRJP1_APIME",
+  "entryAudit": {
+    "firstPublicDate": "2002-01-23",
+    "lastAnnotationUpdateDate": "2026-09-02",
+    "lastSequenceUpdateDate": "1998-01-01",
+    "entryVersion": 124,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 5.0,
+  "organism": {
+    "scientificName": "Apis mellifera",
+    "commonName": "Honeybee",
+    "taxonId": 7460,
+    "evidences": [
+      {
+        "evidenceCode": "ECO:0000312",
+        "source": "Proteomes",
+        "id": "UP000005203"
+      }
+    ],
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Ecdysozoa",
+      "Arthropoda",
+      "Altocrustacea",
+      "Allotriocarida",
+      "Hexapoda",
+      "Insecta",
+      "Pterygota",
+      "Neoptera",
+      "Eumetabola",
+      "Endopterygota",
+      "Hymenoptera",
+      "Apocrita",
+      "Aculeata",
+      "Apoidea",
+      "Anthophila",
+      "Apidae",
+      "Apis"
+    ]
+  },
+  "proteinExistence": "1: Evidence at protein level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000303",
+            "source": "PubMed",
+            "id": "9791542"
+          }
+        ],
+        "value": "Major royal jelly protein 1"
+      }
+    },
+    "alternativeNames": [
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "9395329"
+            }
+          ],
+          "value": "56-kDa protein 4"
+        },
+        "shortNames": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000303",
+                "source": "PubMed",
+                "id": "9395329"
+              }
+            ],
+            "value": "p56kP-4"
+          }
+        ]
+      },
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "15693061"
+            }
+          ],
+          "value": "Apalbumin 1"
+        }
+      },
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "27721892"
+            }
+          ],
+          "value": "Apisin subunit MRJP1"
+        }
+      },
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "9395329"
+            }
+          ],
+          "value": "Bee-milk protein"
+        }
+      },
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Royal jelly protein RJP57-3"
+        },
+        "shortNames": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000303",
+                "source": "PubMed",
+                "id": "9722965"
+              }
+            ],
+            "value": "RJP-3"
+          }
+        ]
+      },
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "21516106"
+            }
+          ],
+          "value": "Royalactin"
+        }
+      }
+    ],
+    "contains": [
+      {
+        "recommendedName": {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "value": "Jellein-1"
+          }
+        },
+        "alternativeNames": [
+          {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "PubMed",
+                  "id": "15203237"
+                }
+              ],
+              "value": "Jelleine-I"
+            }
+          }
+        ]
+      },
+      {
+        "recommendedName": {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "value": "Jellein-2"
+          }
+        },
+        "alternativeNames": [
+          {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "PubMed",
+                  "id": "15203237"
+                }
+              ],
+              "value": "Jelleine-II"
+            }
+          }
+        ]
+      },
+      {
+        "recommendedName": {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "value": "Jellein-4"
+          }
+        },
+        "alternativeNames": [
+          {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "PubMed",
+                  "id": "15203237"
+                }
+              ],
+              "value": "Jelleine-IV"
+            }
+          }
+        ]
+      }
+    ],
+    "flag": "Precursor"
+  },
+  "genes": [
+    {
+      "geneName": {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000303",
+            "source": "PubMed",
+            "id": "12559578"
+          },
+          {
+            "evidenceCode": "ECO:0000303",
+            "source": "PubMed",
+            "id": "17065613"
+          },
+          {
+            "evidenceCode": "ECO:0000303",
+            "source": "PubMed",
+            "id": "9791542"
+          }
+        ],
+        "value": "Mrjp1"
+      },
+      "synonyms": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "17065613"
+            }
+          ],
+          "value": "GB14888"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15607658"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20017154"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "21516106"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "29551410"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31410279"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "34442256"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "36414079"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9791542"
+            },
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Most abundant protein component of royal jelly, a substance produced in the hypopharyngeal gland containing proteins, free amino acids, fatty acids, sugars and other nutrients, which is fed to developing larvae by worker nurse bees (PubMed:15607658, PubMed:20017154, PubMed:21516106, PubMed:31410279, PubMed:9791542). Major royal jelly proteins (Mrjps) are high in essential amino acids and probably have a nutritional function in larval food (PubMed:9791542). All larvae are fed some royal jelly (also known as worker jelly) early in their development but it forms the principal source of nutrition for larvae destined to become queen bees (Probable). Induces the differentiation of honey bee larvae into queens through an Egfr-mediated signaling pathway (PubMed:21516106). Promotes body size increase by activating p70 S6 kinase, stimulates ovary development by augmenting the titer of vitellogenin (Vg) and juvenile hormone, and reduces developmental time by increasing the activity of mitogen-activated protein kinase and inducing 20-hydroxyecdysone (ecdysterone, 20E) production (PubMed:21516106). Together with apisimin forms the apisin complex that polymerizes at low pH, forming a fiber network and increasing the viscosity of royal jelly (PubMed:29551410). The viscous royal Jelly placed in honeycomb cells containing larvae destined to become queens acts as both a food supply and an adhesive preventing larvae from falling out; queens are reared in special large cells oriented vertically (PubMed:29551410). Produced in the spermatheca of adult queen bees, along with other major royal jelly proteins, where it may act as a nutrient supply for sperm stored by mated queens, or be involved in energy metabolism (PubMed:34442256). In the brain, involved in determining worker bee behavior and the transition from nursing to foraging; high levels of Mrjp1 and Mrjp3 promote nursing behavior (PubMed:36414079)"
+        }
+      ],
+      "commentType": "FUNCTION",
+      "molecule": "Major royal jelly protein 1"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15203237"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31862270"
+            }
+          ],
+          "value": "Has antibacterial activity against the Gram-positive bacteria S.aureus ATCC 6535, S.saprophyticus and B.subtilis CCT2471, and the Gram-negative bacteria E.coli CCT1371, E.cloacae ATCC 23355, K.pneumoniae ATCC 13883 and P.aeruginosa ATCC 27853, and antifungal activity against C.albicans (PubMed:15203237, PubMed:31862270). Has antiparasitic activity against Leishmania major, inhibiting proliferation at the promastigote stage but not the amastigote stage; alters membrane permeability and membrane potential of promastigote cells (PubMed:31862270). Lacks significant cytolytic activity and does not induce rat peritoneal mast cell degranulation (PubMed:15203237). Has very low hemolytic activity (PubMed:31862270)"
+        }
+      ],
+      "commentType": "FUNCTION",
+      "molecule": "Jellein-1"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15203237"
+            }
+          ],
+          "value": "Has antibacterial activity against the Gram-positive bacteria S.aureus ATCC 6535, S.saprophyticus and B.subtilis CCT2471, and the Gram-negative bacteria E.coli CCT1371, E.cloacae ATCC 23355, K.pneumoniae ATCC 13883 and P.aeruginosa ATCC 27853, and antifungal activity against C.albicans. Lacks cytolytic activity and does not induce rat peritoneal mast cell degranulation"
+        }
+      ],
+      "commentType": "FUNCTION",
+      "molecule": "Jellein-2"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15203237"
+            }
+          ],
+          "value": "Lacks antibacterial and antifungal activity. Lacks cytolytic activity and does not induce rat peritoneal mast cell degranulation"
+        }
+      ],
+      "commentType": "FUNCTION",
+      "molecule": "Jellein-4"
+    },
+    {
+      "commentType": "BIOPHYSICOCHEMICAL PROPERTIES",
+      "phDependence": {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "31227768"
+              }
+            ],
+            "value": "Optimum pH for protein stability is 4.0. Protein becomes unstable at pH above 9.0."
+          }
+        ]
+      }
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20017154"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "27721892"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "28252287"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "29551410"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "30135511"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "33293513"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "Reference",
+              "id": "Ref.11"
+            },
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "33293513"
+            }
+          ],
+          "value": "Is present in royal jelly in different forms: monomer (55 kDa), oligomeric subunit (ca. 287-420 kDa), and water-insoluble aggregates in sediment after interaction with fatty acids (PubMed:28252287, PubMed:30135511, Ref.11). Component of the apisin heterooligomer complex consisting of 4 copies of MRJP1 and 4 copies of apisimin, associated with 8 molecules of 24-methylenecholesterol; apisimin forms a bridge connecting two MRJP1 dimers (PubMed:20017154, PubMed:27721892, PubMed:28252287, PubMed:29551410, PubMed:30135511, PubMed:33293513). At low pH multiple apisin octamers stack to form filaments that increase the viscosity of royal jelly; these filaments may be stabilized by bound fatty acid chains (PubMed:29551410, PubMed:30135511, PubMed:33293513). The mandibular gland, where royal jelly is produced, has low pH conditions favouring filament formation, while the higher pH of the insect midgut favors filament disassembly (Probable)"
+        }
+      ],
+      "commentType": "SUBUNIT"
+    },
+    {
+      "commentType": "SUBCELLULAR LOCATION",
+      "note": {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "14709007"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15607658"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15693061"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19203288"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "20017154"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "31410279"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9395329"
+              }
+            ],
+            "value": "Incorporated into royal jelly and pollen-bread (PubMed:14709007, PubMed:15607658, PubMed:15693061, PubMed:20017154, PubMed:31410279, PubMed:9395329). Found in the cytoplasm of neuronal cells in the brain, associated with cytoskeletal-like filaments (PubMed:19203288). Also secreted into the intercellular spaces of the mushroom body (PubMed:19203288). It is unclear if this protein is found inside ommatidial rhabdomeres or is secreted into the intercellular space of the rhabdom (PubMed:19203288)"
+          }
+        ]
+      },
+      "subcellularLocations": [
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "14709007"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15203237"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15607658"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15693061"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19203288"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "20017154"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "31410279"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9395329"
+              }
+            ],
+            "value": "Secreted",
+            "id": "SL-0243"
+          }
+        },
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19203288"
+              }
+            ],
+            "value": "Cytoplasm",
+            "id": "SL-0086"
+          }
+        },
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19203288"
+              }
+            ],
+            "value": "Cell projection, rhabdomere",
+            "id": "SL-0551"
+          }
+        },
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19203288"
+              }
+            ],
+            "value": "Cytoplasm, cytoskeleton",
+            "id": "SL-0090"
+          }
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15203237"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15607658"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "17065613"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "19203288"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31410279"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "34442256"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "36414079"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9395329"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9722965"
+            }
+          ],
+          "value": "Found in and secreted from the hypopharyngeal glands of the worker honey bee (at protein level); expression peaks at 12 days post eclosion (PubMed:15203237, PubMed:15607658, PubMed:31410279, PubMed:9395329). Expressed in the brains of worker bees (at protein level); found in antennal lobe, optical lobe and a subpopulation of Kenyon cells in the mushroom body (PubMed:17065613, PubMed:19203288, PubMed:36414079, PubMed:9722965). Found in the ommatidia of worker bees (at protein level) (PubMed:19203288). Expressed in the spermatheca of adult queen bees (at protein level); expression levels are higher in mated queens than in virgin queens (PubMed:34442256). Expressed in queen bee ovaries and male drone testes (PubMed:17065613)"
+        }
+      ],
+      "commentType": "TISSUE SPECIFICITY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "17065613"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "19203288"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31410279"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "36414079"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9395329"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9722965"
+            }
+          ],
+          "value": "Expressed in the heads of worker bees, starting shortly after eclosion and continuing for 2-3 weeks; during the age-related subcaste transition from nurse worker bee to forager worker bee expression of this and other bee-milk proteins is reduced and replaced with expression of digestive proteins such as alpha-glucosidase (at protein level) (PubMed:19203288, PubMed:9395329, PubMed:9722965). In adult worker bees expression in the brain varies with age, being higher in young nurse bees compared to older forager bees (at protein level) (PubMed:36414079). Expression in the brains of worker bees peaks at 12 days post eclosion (PubMed:31410279). Expressed in larval queen bees (PubMed:17065613). Expressed in larval and pupal male drone bees (PubMed:17065613)"
+        }
+      ],
+      "commentType": "DEVELOPMENTAL STAGE"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "30235865"
+            }
+          ],
+          "value": "Moderately down-regulated by the ecdysteroid 20-hydroxyecdysone (ecdysterone or 20E)"
+        }
+      ],
+      "commentType": "INDUCTION"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "28252287"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "30135511"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "33293513"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9395329"
+            }
+          ],
+          "value": "N-glycosylated on Asn-28, Asn-144 and Asn-177 (PubMed:30135511, PubMed:33293513, PubMed:9395329). Glycosylation is required to prevent apisin multimers from aggregating (PubMed:28252287)"
+        }
+      ],
+      "commentType": "PTM"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "15203237"
+            }
+          ],
+          "value": "Jellein-2 is probably processed to yield jellein-1 and jellein-4"
+        }
+      ],
+      "commentType": "PTM"
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Major royal jelly protein 1",
+      "method": "MALDI",
+      "molWeight": 49311.0,
+      "molWeightError": 0.0,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "30135511"
+        }
+      ]
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Major royal jelly protein 1",
+      "method": "Electrospray",
+      "molWeight": 51970.0,
+      "molWeightError": 0.0,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "28252287"
+        }
+      ]
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Major royal jelly protein 1",
+      "method": "MALDI",
+      "molWeight": 49420.0,
+      "molWeightError": 0.0,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19203288"
+        }
+      ]
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Jellein-1",
+      "method": "Electrospray",
+      "molWeight": 953.24,
+      "molWeightError": 0.17,
+      "note": "Jellein-1.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Jellein-2",
+      "method": "Electrospray",
+      "molWeight": 1054.3,
+      "molWeightError": 0.18,
+      "note": "Jellein-2.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "commentType": "MASS SPECTROMETRY",
+      "molecule": "Jellein-4",
+      "method": "Electrospray",
+      "molWeight": 942.13,
+      "molWeightError": 0.17,
+      "note": "Jellein-4.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "36414079"
+            }
+          ],
+          "value": "RNAi-mediated knockdown in adult worker bees significantly increases behavioral transition from nursing to foraging"
+        }
+      ],
+      "commentType": "DISRUPTION PHENOTYPE"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "16290177"
+            }
+          ],
+          "value": "Exhibits a growth factor-like action on primary-cultured rat hepatocytes by stimulating DNA synthesis and protecting cells from apoptosis induced by serum deprivation. Also activates mitogen-activated protein kinase, as well as protein kinase B, a key regulator of cell survival (PubMed:16290177)"
+        }
+      ],
+      "commentType": "MISCELLANEOUS"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "21516106"
+            }
+          ],
+          "value": "Degraded proportionally to the period of storage, and is completely lost during storage at 40 degrees Celsius for 30 days"
+        }
+      ],
+      "commentType": "MISCELLANEOUS"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Belongs to the major royal jelly protein family"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Neither His-431 nor Leu-432 is followed in the nucleotide sequence by the expected Gly residue that would be required to produce amidation"
+        }
+      ],
+      "commentType": "CAUTION"
+    },
+    {
+      "commentType": "WEB RESOURCE",
+      "resourceName": "Protein Spotlight",
+      "resourceUrl": "https://www.proteinspotlight.org/back_issues/130",
+      "ftp": false,
+      "note": "A queen's dinner - Issue 130 of August 2011"
+    }
+  ],
+  "features": [
+    {
+      "type": "Signal",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 19,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "11302159"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "14709007"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9791542"
+        }
+      ]
+    },
+    {
+      "type": "Chain",
+      "location": {
+        "start": {
+          "value": 20,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 432,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Major royal jelly protein 1",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "14709007"
+        },
+        {
+          "evidenceCode": "ECO:0000305",
+          "source": "PubMed",
+          "id": "9395329"
+        },
+        {
+          "evidenceCode": "ECO:0000305",
+          "source": "PubMed",
+          "id": "9791542"
+        }
+      ],
+      "featureId": "PRO_0000031043"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 424,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 432,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Jellein-2",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ],
+      "featureId": "PRO_0000224649"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 424,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 431,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Jellein-4",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ],
+      "featureId": "PRO_0000224650"
+    },
+    {
+      "type": "Peptide",
+      "location": {
+        "start": {
+          "value": 425,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 432,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Jellein-1",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ],
+      "featureId": "PRO_0000224648"
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 364,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 364,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:19812"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "30135511"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ],
+      "ligand": {
+        "name": "24-methylenecholesterol",
+        "id": "ChEBI:CHEBI:19812"
+      }
+    },
+    {
+      "type": "Modified residue",
+      "location": {
+        "start": {
+          "value": 431,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 431,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Histidine amide",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "type": "Modified residue",
+      "location": {
+        "start": {
+          "value": 432,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 432,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Leucine amide",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "type": "Glycosylation",
+      "location": {
+        "start": {
+          "value": 28,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 28,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "N-linked (GlcNAc...) asparagine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "33293513"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ],
+      "featureId": ""
+    },
+    {
+      "type": "Glycosylation",
+      "location": {
+        "start": {
+          "value": 144,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 144,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "N-linked (GlcNAc...) asparagine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "30135511"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "33293513"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "5YYL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ],
+      "featureId": ""
+    },
+    {
+      "type": "Glycosylation",
+      "location": {
+        "start": {
+          "value": 177,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 177,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "N-linked (GlcNAc...) asparagine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "33293513"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ],
+      "featureId": ""
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 118,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 150,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "30135511"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "33293513"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "5YYL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 132,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 195,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "30135511"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "33293513"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "5YYL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 329,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 416,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "30135511"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "33293513"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "5YYL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Sequence conflict",
+      "location": {
+        "start": {
+          "value": 28,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 28,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in Ref. 7; AA sequence",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "N",
+        "alternativeSequences": [
+          "L"
+        ]
+      }
+    },
+    {
+      "type": "Sequence conflict",
+      "location": {
+        "start": {
+          "value": 30,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 30,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in Ref. 7; AA sequence",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "S",
+        "alternativeSequences": [
+          "K"
+        ]
+      }
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 25,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 28,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 33,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 39,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 47,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 56,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 61,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 63,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 65,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 72,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 75,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 81,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 89,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 97,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 99,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 108,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 110,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 113,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 116,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 120,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 124,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 129,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 133,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 139,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 144,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 146,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 153,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 158,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 159,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 162,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 163,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 169,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 172,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 175,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 178,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 180,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 185,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 194,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 196,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 198,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 201,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 207,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 208,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 211,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 212,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 217,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 218,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 220,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 222,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 227,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 229,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 231,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 235,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 237,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 239,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 242,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 245,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 248,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 253,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 258,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 260,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 262,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 264,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 271,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 275,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 280,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 281,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 284,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 290,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 292,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 295,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 300,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 302,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 304,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 306,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 311,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 315,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 321,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 322,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 325,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 326,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 331,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 338,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 340,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 342,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 346,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 348,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 350,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 352,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 361,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 367,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 372,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 376,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 383,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 385,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 389,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 400,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 406,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 407,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 411,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 417,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 420,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 424,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 430,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-0002",
+      "category": "Technical term",
+      "name": "3D-structure"
+    },
+    {
+      "id": "KW-0027",
+      "category": "PTM",
+      "name": "Amidation"
+    },
+    {
+      "id": "KW-0044",
+      "category": "Molecular function",
+      "name": "Antibiotic"
+    },
+    {
+      "id": "KW-0929",
+      "category": "Molecular function",
+      "name": "Antimicrobial"
+    },
+    {
+      "id": "KW-0966",
+      "category": "Cellular component",
+      "name": "Cell projection"
+    },
+    {
+      "id": "KW-0963",
+      "category": "Cellular component",
+      "name": "Cytoplasm"
+    },
+    {
+      "id": "KW-0206",
+      "category": "Cellular component",
+      "name": "Cytoskeleton"
+    },
+    {
+      "id": "KW-0217",
+      "category": "Molecular function",
+      "name": "Developmental protein"
+    },
+    {
+      "id": "KW-0903",
+      "category": "Technical term",
+      "name": "Direct protein sequencing"
+    },
+    {
+      "id": "KW-1015",
+      "category": "PTM",
+      "name": "Disulfide bond"
+    },
+    {
+      "id": "KW-0295",
+      "category": "Molecular function",
+      "name": "Fungicide"
+    },
+    {
+      "id": "KW-0325",
+      "category": "PTM",
+      "name": "Glycoprotein"
+    },
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0964",
+      "category": "Cellular component",
+      "name": "Secreted"
+    },
+    {
+      "id": "KW-0732",
+      "category": "Domain",
+      "name": "Signal"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "9395329",
+        "citationType": "journal article",
+        "authors": [
+          "Ohashi K.",
+          "Natori S.",
+          "Kubo T."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "9395329"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1111/j.1432-1033.1997.t01-1-00797.x"
+          }
+        ],
+        "title": "Change in the mode of gene expression of the hypopharyngeal gland cells with an age-dependent role change of the worker honeybee Apis mellifera L.",
+        "publicationDate": "1997",
+        "journal": "Eur. J. Biochem.",
+        "firstPage": "797",
+        "lastPage": "802",
+        "volume": "249"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]",
+        "PROTEIN SEQUENCE OF 39-48; 63-71 AND 361-380",
+        "FUNCTION",
+        "SUBCELLULAR LOCATION",
+        "TISSUE SPECIFICITY",
+        "DEVELOPMENTAL STAGE",
+        "GLYCOSYLATION"
+      ],
+      "referenceComments": [
+        {
+          "value": "Hypopharyngeal gland",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 2,
+      "citation": {
+        "id": "9791542",
+        "citationType": "journal article",
+        "authors": [
+          "Schmitzova J.",
+          "Klaudiny J.",
+          "Albert S.",
+          "Schroeder W.",
+          "Schreckengost W.",
+          "Hanes J.",
+          "Judova J.",
+          "Simuth J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "9791542"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1007/s000180050229"
+          }
+        ],
+        "title": "A family of major royal jelly proteins of the honeybee Apis mellifera L.",
+        "publicationDate": "1998",
+        "journal": "Cell. Mol. Life Sci.",
+        "firstPage": "1020",
+        "lastPage": "1030",
+        "volume": "54"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]",
+        "PROTEIN SEQUENCE OF 20-30",
+        "FUNCTION"
+      ],
+      "referenceComments": [
+        {
+          "value": "Head",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 3,
+      "citation": {
+        "id": "12559578",
+        "citationType": "journal article",
+        "authors": [
+          "Malecova B.",
+          "Ramser J.",
+          "O'Brien J.K.",
+          "Janitz M.",
+          "Judova J.",
+          "Lehrach H.",
+          "Simuth J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "12559578"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/s0378-1119(02)01174-5"
+          }
+        ],
+        "title": "Honeybee (Apis mellifera L.) mrjp gene family: computational analysis of putative promoters and genomic structure of mrjp1, the gene coding for the most abundant protein of larval food.",
+        "publicationDate": "2003",
+        "journal": "Gene",
+        "firstPage": "165",
+        "lastPage": "175",
+        "volume": "303"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [GENOMIC DNA]"
+      ]
+    },
+    {
+      "referenceNumber": 4,
+      "citation": {
+        "id": "15037093",
+        "citationType": "journal article",
+        "authors": [
+          "Albert S.",
+          "Klaudiny J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15037093"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.jinsphys.2003.09.008"
+          }
+        ],
+        "title": "The MRJP/YELLOW protein family of Apis mellifera: identification of new members in the EST library.",
+        "publicationDate": "2004",
+        "journal": "J. Insect Physiol.",
+        "firstPage": "51",
+        "lastPage": "59",
+        "volume": "50"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ]
+    },
+    {
+      "referenceNumber": 5,
+      "citation": {
+        "id": "CI-4114CDKQIMCNR",
+        "citationType": "submission",
+        "authors": [
+          "Yoon B.S.",
+          "Nguyen K.T."
+        ],
+        "title": "Cloning, expression and monoclonal antibody generation of major royal jelly protein 1 (MJRP1) from Apis mellifera.",
+        "publicationDate": "MAY-2009",
+        "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ]
+    },
+    {
+      "referenceNumber": 6,
+      "citation": {
+        "id": "24479613",
+        "citationType": "journal article",
+        "authoringGroup": [
+          "HGSC production teams",
+          "Honey Bee Genome Sequencing Consortium"
+        ],
+        "authors": [
+          "Elsik C.G.",
+          "Worley K.C.",
+          "Bennett A.K.",
+          "Beye M.",
+          "Camara F.",
+          "Childers C.P.",
+          "de Graaf D.C.",
+          "Debyser G.",
+          "Deng J.",
+          "Devreese B.",
+          "Elhaik E.",
+          "Evans J.D.",
+          "Foster L.J.",
+          "Graur D.",
+          "Guigo R.",
+          "Hoff K.J.",
+          "Holder M.E.",
+          "Hudson M.E.",
+          "Hunt G.J.",
+          "Jiang H.",
+          "Joshi V.",
+          "Khetani R.S.",
+          "Kosarev P.",
+          "Kovar C.L.",
+          "Ma J.",
+          "Maleszka R.",
+          "Moritz R.F.",
+          "Munoz-Torres M.C.",
+          "Murphy T.D.",
+          "Muzny D.M.",
+          "Newsham I.F.",
+          "Reese J.T.",
+          "Robertson H.M.",
+          "Robinson G.E.",
+          "Rueppell O.",
+          "Solovyev V.",
+          "Stanke M.",
+          "Stolle E.",
+          "Tsuruda J.M.",
+          "Vaerenbergh M.V.",
+          "Waterhouse R.M.",
+          "Weaver D.B.",
+          "Whitfield C.W.",
+          "Wu Y.",
+          "Zdobnov E.M.",
+          "Zhang L.",
+          "Zhu D.",
+          "Gibbs R.A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "24479613"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1186/1471-2164-15-86"
+          }
+        ],
+        "title": "Finding the missing honey bee genes: lessons learned from a genome upgrade.",
+        "publicationDate": "2014",
+        "journal": "BMC Genomics",
+        "firstPage": "86",
+        "lastPage": "86",
+        "volume": "15"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+      ]
+    },
+    {
+      "referenceNumber": 7,
+      "citation": {
+        "id": "11302159",
+        "citationType": "journal article",
+        "authors": [
+          "Kamakura M.",
+          "Fukuda T.",
+          "Fukushima M.",
+          "Yonekura M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "11302159"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1271/bbb.65.277"
+          }
+        ],
+        "title": "Storage-dependent degradation of 57-kDa protein in royal jelly: a possible marker for freshness.",
+        "publicationDate": "2001",
+        "journal": "Biosci. Biotechnol. Biochem.",
+        "firstPage": "277",
+        "lastPage": "284",
+        "volume": "65"
+      },
+      "referencePositions": [
+        "PROTEIN SEQUENCE OF 20-34"
+      ]
+    },
+    {
+      "referenceNumber": 8,
+      "citation": {
+        "id": "14709007",
+        "citationType": "journal article",
+        "authors": [
+          "Sano O.",
+          "Kunikata T.",
+          "Kohno K.",
+          "Iwaki K.",
+          "Ikeda M.",
+          "Kurimoto M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "14709007"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1021/jf030340e"
+          }
+        ],
+        "title": "Characterization of royal jelly proteins in both Africanized and European honeybees (Apis mellifera) by two-dimensional gel electrophoresis.",
+        "publicationDate": "2004",
+        "journal": "J. Agric. Food Chem.",
+        "firstPage": "15",
+        "lastPage": "20",
+        "volume": "52"
+      },
+      "referencePositions": [
+        "PROTEIN SEQUENCE OF 20-30",
+        "SUBCELLULAR LOCATION"
+      ]
+    },
+    {
+      "referenceNumber": 9,
+      "citation": {
+        "id": "15203237",
+        "citationType": "journal article",
+        "authors": [
+          "Fontana R.",
+          "Mendes M.A.",
+          "de Souza B.M.",
+          "Konno K.",
+          "Cesar L.M.",
+          "Malaspina O.",
+          "Palma M.S."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15203237"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.peptides.2004.03.016"
+          }
+        ],
+        "title": "Jelleines: a family of antimicrobial peptides from the royal jelly of honeybees (Apis mellifera).",
+        "publicationDate": "2004",
+        "journal": "Peptides",
+        "firstPage": "919",
+        "lastPage": "928",
+        "volume": "25"
+      },
+      "referencePositions": [
+        "PROTEIN SEQUENCE OF 424-432",
+        "FUNCTION",
+        "SUBCELLULAR LOCATION",
+        "TISSUE SPECIFICITY",
+        "MASS SPECTROMETRY",
+        "AMIDATION AT HIS-431 AND LEU-432"
+      ]
+    },
+    {
+      "referenceNumber": 10,
+      "citation": {
+        "id": "9722965",
+        "citationType": "journal article",
+        "authors": [
+          "Kucharski R.",
+          "Maleszka R.",
+          "Hayward D.C.",
+          "Ball E.E."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "9722965"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1007/s001140050512"
+          }
+        ],
+        "title": "A royal jelly protein is expressed in a subset of Kenyon cells in the mushroom bodies of the honey bee brain.",
+        "publicationDate": "1998",
+        "journal": "Naturwissenschaften",
+        "firstPage": "343",
+        "lastPage": "346",
+        "volume": "85"
+      },
+      "referencePositions": [
+        "TISSUE SPECIFICITY",
+        "DEVELOPMENTAL STAGE"
+      ]
+    },
+    {
+      "referenceNumber": 11,
+      "citation": {
+        "id": "CI-5BC032PR12LJ2",
+        "citationType": "journal article",
+        "authors": [
+          "Simuth J."
+        ],
+        "title": "Some properties of the main protein of honeybee (Apis mellifera) royal jelly.",
+        "publicationDate": "2001",
+        "journal": "Apidologie",
+        "firstPage": "69",
+        "lastPage": "80",
+        "volume": "32"
+      },
+      "referencePositions": [
+        "SUBUNIT"
+      ]
+    },
+    {
+      "referenceNumber": 12,
+      "citation": {
+        "id": "15607658",
+        "citationType": "journal article",
+        "authors": [
+          "Santos K.S.",
+          "dos Santos L.D.",
+          "Mendes M.A.",
+          "de Souza B.M.",
+          "Malaspina O.",
+          "Palma M.S."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15607658"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.ibmb.2004.10.003"
+          }
+        ],
+        "title": "Profiling the proteome complement of the secretion from hypopharyngeal gland of Africanized nurse-honeybees (Apis mellifera L.).",
+        "publicationDate": "2005",
+        "journal": "Insect Biochem. Mol. Biol.",
+        "firstPage": "85",
+        "lastPage": "91",
+        "volume": "35"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "SUBCELLULAR LOCATION",
+        "TISSUE SPECIFICITY"
+      ]
+    },
+    {
+      "referenceNumber": 13,
+      "citation": {
+        "id": "15693061",
+        "citationType": "journal article",
+        "authors": [
+          "Scarselli R.",
+          "Donadio E.",
+          "Giuffrida M.G.",
+          "Fortunato D.",
+          "Conti A.",
+          "Balestreri E.",
+          "Felicioli R.",
+          "Pinzauti M.",
+          "Sabatini A.G.",
+          "Felicioli A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15693061"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1002/pmic.200401149"
+          }
+        ],
+        "title": "Towards royal jelly proteome.",
+        "publicationDate": "2005",
+        "journal": "Proteomics",
+        "firstPage": "769",
+        "lastPage": "776",
+        "volume": "5"
+      },
+      "referencePositions": [
+        "SUBCELLULAR LOCATION"
+      ]
+    },
+    {
+      "referenceNumber": 14,
+      "citation": {
+        "id": "17065613",
+        "citationType": "journal article",
+        "authors": [
+          "Drapeau M.D.",
+          "Albert S.",
+          "Kucharski R.",
+          "Prusko C.",
+          "Maleszka R."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "17065613"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1101/gr.5012006"
+          }
+        ],
+        "title": "Evolution of the Yellow/Major Royal Jelly Protein family and the emergence of social behavior in honey bees.",
+        "publicationDate": "2006",
+        "journal": "Genome Res.",
+        "firstPage": "1385",
+        "lastPage": "1394",
+        "volume": "16"
+      },
+      "referencePositions": [
+        "IDENTIFICATION",
+        "TISSUE SPECIFICITY",
+        "DEVELOPMENTAL STAGE"
+      ]
+    },
+    {
+      "referenceNumber": 15,
+      "citation": {
+        "id": "16290177",
+        "citationType": "journal article",
+        "authors": [
+          "Kamakura M.",
+          "Sakaki T."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "16290177"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.pep.2005.08.004"
+          }
+        ],
+        "title": "A hypopharyngeal gland protein of the worker honeybee Apis mellifera L. enhances proliferation of primary-cultured rat hepatocytes and suppresses apoptosis in the absence of serum.",
+        "publicationDate": "2006",
+        "journal": "Protein Expr. Purif.",
+        "firstPage": "307",
+        "lastPage": "314",
+        "volume": "45"
+      },
+      "referencePositions": [
+        "IDENTIFICATION"
+      ]
+    },
+    {
+      "referenceNumber": 16,
+      "citation": {
+        "id": "19203288",
+        "citationType": "journal article",
+        "authors": [
+          "Garcia L.",
+          "Saraiva Garcia C.H.",
+          "Calabria L.K.",
+          "Costa Nunes da Cruz G.",
+          "Sanchez Puentes A.",
+          "Bao S.N.",
+          "Fontes W.",
+          "Ricart C.A.",
+          "Salmen Espindola F.",
+          "Valle de Sousa M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "19203288"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1021/pr800823r"
+          }
+        ],
+        "title": "Proteomic analysis of honey bee brain upon ontogenetic and behavioral development.",
+        "publicationDate": "2009",
+        "journal": "J. Proteome Res.",
+        "firstPage": "1464",
+        "lastPage": "1473",
+        "volume": "8"
+      },
+      "referencePositions": [
+        "SUBCELLULAR LOCATION",
+        "TISSUE SPECIFICITY",
+        "DEVELOPMENTAL STAGE",
+        "MASS SPECTROMETRY",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ]
+    },
+    {
+      "referenceNumber": 17,
+      "citation": {
+        "id": "20017154",
+        "citationType": "journal article",
+        "authors": [
+          "Tamura S.",
+          "Amano S.",
+          "Kono T.",
+          "Kondoh J.",
+          "Yamaguchi K.",
+          "Kobayashi S.",
+          "Ayabe T.",
+          "Moriyama T."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "20017154"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1002/pmic.200900541"
+          }
+        ],
+        "title": "Molecular characteristics and physiological functions of major royal jelly protein 1 oligomer.",
+        "publicationDate": "2009",
+        "journal": "Proteomics",
+        "firstPage": "5534",
+        "lastPage": "5543",
+        "volume": "9"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "IDENTIFICATION IN APISIN COMPLEX",
+        "SUBCELLULAR LOCATION"
+      ]
+    },
+    {
+      "referenceNumber": 18,
+      "citation": {
+        "id": "21516106",
+        "citationType": "journal article",
+        "authors": [
+          "Kamakura M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "21516106"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nature10093"
+          }
+        ],
+        "title": "Royalactin induces queen differentiation in honeybees.",
+        "publicationDate": "2011",
+        "journal": "Nature",
+        "firstPage": "478",
+        "lastPage": "483",
+        "volume": "473"
+      },
+      "referencePositions": [
+        "FUNCTION"
+      ]
+    },
+    {
+      "referenceNumber": 19,
+      "citation": {
+        "id": "27721892",
+        "citationType": "journal article",
+        "authors": [
+          "Furusawa T.",
+          "Arai Y.",
+          "Kato K.",
+          "Ichihara K."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "27721892"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1155/2016/5040528"
+          }
+        ],
+        "title": "Quantitative analysis of apisin, a major protein unique to royal jelly.",
+        "publicationDate": "2016",
+        "journal": "Evid. Based Complement Alternat. Med.",
+        "firstPage": "5040528",
+        "lastPage": "5040528",
+        "volume": "2016"
+      },
+      "referencePositions": [
+        "SUBUNIT"
+      ]
+    },
+    {
+      "referenceNumber": 20,
+      "citation": {
+        "id": "28252287",
+        "citationType": "journal article",
+        "authors": [
+          "Mandacaru S.C.",
+          "do Vale L.H.",
+          "Vahidi S.",
+          "Xiao Y.",
+          "Skinner O.S.",
+          "Ricart C.A.",
+          "Kelleher N.L.",
+          "de Sousa M.V.",
+          "Konermann L."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "28252287"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1021/acs.biochem.7b00020"
+          }
+        ],
+        "title": "Characterizing the Structure and Oligomerization of Major Royal Jelly Protein 1 (MRJP1) by Mass Spectrometry and Complementary Biophysical Tools.",
+        "publicationDate": "2017",
+        "journal": "Biochemistry",
+        "firstPage": "1645",
+        "lastPage": "1655",
+        "volume": "56"
+      },
+      "referencePositions": [
+        "SUBUNIT",
+        "GLYCOSYLATION",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ]
+    },
+    {
+      "referenceNumber": 21,
+      "citation": {
+        "id": "29551410",
+        "citationType": "journal article",
+        "authors": [
+          "Buttstedt A.",
+          "Muresan C.I.",
+          "Lilie H.",
+          "Hause G.",
+          "Ihling C.H.",
+          "Schulze S.H.",
+          "Pietzsch M.",
+          "Moritz R.F.A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "29551410"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.cub.2018.02.022"
+          }
+        ],
+        "title": "How Honeybees Defy Gravity with Royal Jelly to Raise Queens.",
+        "publicationDate": "2018",
+        "journal": "Curr. Biol.",
+        "firstPage": "1095",
+        "lastPage": "1100.e3",
+        "volume": "28"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "INTERACTION WITH APISIMIN",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ]
+    },
+    {
+      "referenceNumber": 22,
+      "citation": {
+        "id": "30235865",
+        "citationType": "journal article",
+        "authors": [
+          "Winkler P.",
+          "Sieg F.",
+          "Buttstedt A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "30235865"
+          },
+          {
+            "database": "DOI",
+            "id": "10.3390/insects9030122"
+          }
+        ],
+        "title": "Transcriptional Control of Honey Bee (Apis mellifera) Major Royal Jelly Proteins by 20-Hydroxyecdysone.",
+        "publicationDate": "2018",
+        "journal": "Insects",
+        "firstPage": "0",
+        "lastPage": "0",
+        "volume": "9"
+      },
+      "referencePositions": [
+        "INDUCTION BY 20-HYDROXYECDYSONE"
+      ]
+    },
+    {
+      "referenceNumber": 23,
+      "citation": {
+        "id": "31410279",
+        "citationType": "journal article",
+        "authors": [
+          "Dobritzsch D.",
+          "Aumer D.",
+          "Fuszard M.",
+          "Erler S.",
+          "Buttstedt A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "31410279"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1002/ece3.5429"
+          }
+        ],
+        "title": "The rise and fall of major royal jelly proteins during a honeybee (Apis mellifera) workers' life.",
+        "publicationDate": "2019",
+        "journal": "Ecol. Evol.",
+        "firstPage": "8771",
+        "lastPage": "8782",
+        "volume": "9"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "SUBCELLULAR LOCATION",
+        "TISSUE SPECIFICITY",
+        "DEVELOPMENTAL STAGE",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ]
+    },
+    {
+      "referenceNumber": 24,
+      "citation": {
+        "id": "31227768",
+        "citationType": "journal article",
+        "authors": [
+          "Muresan C.I.",
+          "Buttstedt A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "31227768"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/s41598-019-45460-0"
+          }
+        ],
+        "title": "pH-dependent stability of honey bee (Apis mellifera) major royal jelly proteins.",
+        "publicationDate": "2019",
+        "journal": "Sci. Rep.",
+        "firstPage": "9014",
+        "lastPage": "9014",
+        "volume": "9"
+      },
+      "referencePositions": [
+        "BIOPHYSICOCHEMICAL PROPERTIES"
+      ]
+    },
+    {
+      "referenceNumber": 25,
+      "citation": {
+        "id": "31862270",
+        "citationType": "journal article",
+        "authors": [
+          "Zahedifard F.",
+          "Lee H.",
+          "No J.H.",
+          "Salimi M.",
+          "Seyed N.",
+          "Asoodeh A.",
+          "Rafati S."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "31862270"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.exppara.2019.107823"
+          }
+        ],
+        "title": "Comparative study of different forms of Jellein antimicrobial peptide on Leishmania parasite.",
+        "publicationDate": "2020",
+        "journal": "Exp. Parasitol.",
+        "firstPage": "107823",
+        "lastPage": "107823",
+        "volume": "209"
+      },
+      "referencePositions": [
+        "FUNCTION"
+      ]
+    },
+    {
+      "referenceNumber": 26,
+      "citation": {
+        "id": "34442256",
+        "citationType": "journal article",
+        "authors": [
+          "Park H.G.",
+          "Kim B.Y.",
+          "Kim J.M.",
+          "Choi Y.S.",
+          "Yoon H.J.",
+          "Lee K.S.",
+          "Jin B.R."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "34442256"
+          },
+          {
+            "database": "DOI",
+            "id": "10.3390/insects12080690"
+          }
+        ],
+        "title": "Upregulation of Transferrin and Major Royal Jelly Proteins in the Spermathecal Fluid of Mated Honeybee (Apis mellifera) Queens.",
+        "publicationDate": "2021",
+        "journal": "Insects",
+        "firstPage": "0",
+        "lastPage": "0",
+        "volume": "12"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "TISSUE SPECIFICITY"
+      ]
+    },
+    {
+      "referenceNumber": 27,
+      "citation": {
+        "id": "36414079",
+        "citationType": "journal article",
+        "authors": [
+          "Fang Y.",
+          "Feng M.",
+          "Ma C.",
+          "Rueppell O.",
+          "Li J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "36414079"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.ijbiomac.2022.11.150"
+          }
+        ],
+        "title": "Major royal jelly proteins influence the neurobiological regulation of the division of labor among honey bee workers.",
+        "publicationDate": "2023",
+        "journal": "Int. J. Biol. Macromol.",
+        "firstPage": "848",
+        "lastPage": "860",
+        "volume": "225"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "TISSUE SPECIFICITY",
+        "DEVELOPMENTAL STAGE",
+        "DISRUPTION PHENOTYPE",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ]
+    },
+    {
+      "referenceNumber": 28,
+      "citation": {
+        "id": "30135511",
+        "citationType": "journal article",
+        "authors": [
+          "Tian W.",
+          "Li M.",
+          "Guo H.",
+          "Peng W.",
+          "Xue X.",
+          "Hu Y.",
+          "Liu Y.",
+          "Zhao Y.",
+          "Fang X.",
+          "Wang K.",
+          "Li X.",
+          "Tong Y.",
+          "Conlon M.A.",
+          "Wu W.",
+          "Ren F.",
+          "Chen Z."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "30135511"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/s41467-018-05619-1"
+          }
+        ],
+        "title": "Architecture of the native major royal jelly protein 1 oligomer.",
+        "publicationDate": "2018",
+        "journal": "Nat. Commun.",
+        "firstPage": "3373",
+        "lastPage": "3373",
+        "volume": "9"
+      },
+      "referencePositions": [
+        "X-RAY CRYSTALLOGRAPHY (2.65 ANGSTROMS) IN COMPLEX WITH APISIMIN AND 24-METHYLENECHOLESTEROL",
+        "IDENTIFICATION IN THE APISIN COMPLEX",
+        "GLYCOSYLATION AT ASN-144",
+        "DISULFIDE BONDS",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "5YYL"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 29,
+      "citation": {
+        "id": "33293513",
+        "citationType": "journal article",
+        "authors": [
+          "Mattei S.",
+          "Ban A.",
+          "Picenoni A.",
+          "Leibundgut M.",
+          "Glockshuber R.",
+          "Boehringer D."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "33293513"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/s41467-020-20135-x"
+          }
+        ],
+        "title": "Structure of native glycolipoprotein filaments in honeybee royal jelly.",
+        "publicationDate": "2020",
+        "journal": "Nat. Commun.",
+        "firstPage": "6267",
+        "lastPage": "6267",
+        "volume": "11"
+      },
+      "referencePositions": [
+        "STRUCTURE BY ELECTRON MICROSCOPY (3.50 ANGSTROMS) IN COMPLEX WITH APISIMIN AND 24-METHYLENECHOLESTEROL",
+        "IDENTIFICATION IN THE APISIN COMPLEX",
+        "GLYCOSYLATION AT ASN-28; ASN-144 AND ASN-177",
+        "DISULFIDE BONDS",
+        "IDENTIFICATION BY MASS SPECTROMETRY"
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "7ASD"
+        }
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "D79207",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "BAA23639.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AF000633",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAC61895.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AF388203",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAM73637.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "Genomic_DNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "GQ160518",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ACS66836.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001011579.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001011579.1"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5YYL",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.65 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=1-432"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7ASD",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "AA/BA/CA/DA/EA/FA/GA/HA=1-432"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "5YYL",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PDBsum",
+      "id": "7ASD",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "O18330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-11892",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "O18330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "7460.O18330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Allergome",
+      "id": "7627",
+      "properties": [
+        {
+          "key": "AllergenName",
+          "value": "Api m Apalbumin 1"
+        }
+      ]
+    },
+    {
+      "database": "GlyConnect",
+      "id": "O18330",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "4 N-Linked glycans"
+        }
+      ]
+    },
+    {
+      "database": "GlyCosmos",
+      "id": "O18330",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "3 sites, 8 glycans"
+        }
+      ]
+    },
+    {
+      "database": "PaxDb",
+      "id": "7460-O18330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EnsemblMetazoa",
+      "id": "NM_001011579",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "NP_001011579"
+        },
+        {
+          "key": "GeneId",
+          "value": "GeneID_406090"
+        }
+      ]
+    },
+    {
+      "database": "GeneID",
+      "id": "406090",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "KEGG",
+      "id": "ame:406090",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CTD",
+      "id": "406090",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "eggNOG",
+      "id": "ENOG502SCJK",
+      "properties": [
+        {
+          "key": "ToxonomicScope",
+          "value": "Eukaryota"
+        }
+      ]
+    },
+    {
+      "database": "HOGENOM",
+      "id": "CLU_031076_2_1_1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "InParanoid",
+      "id": "O18330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OMA",
+      "id": "CENPDND",
+      "properties": [
+        {
+          "key": "Fingerprint",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OrthoDB",
+      "id": "8184345at2759",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PhylomeDB",
+      "id": "O18330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000005203",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Linkage group LG11"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005737",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:cytoplasm"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "EXP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19203288"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005856",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:cytoskeleton"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:UniProtKB-SubCell"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005576",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:extracellular region"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "15203237"
+        },
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19203288"
+        },
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "30135511"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0016028",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:rhabdomere"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:UniProtKB-SubCell"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0032934",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:sterol binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IPI:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000353",
+          "source": "PubMed",
+          "id": "30135511"
+        },
+        {
+          "evidenceCode": "ECO:0000353",
+          "source": "PubMed",
+          "id": "33293513"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0048650",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:caste determination, influence by environmental factors"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "21516106"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0050832",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:defense response to fungus"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0050829",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:defense response to Gram-negative bacterium"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0050830",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:defense response to Gram-positive bacterium"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "15203237"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0022609",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:multicellular organism adhesion to substrate"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "29551410"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "2.120.10.30:FF:000177",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Major royal jelly protein 3"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "2.120.10.30",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "TolB, C-terminal domain"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR011042",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "6-blade_b-propeller_TolB-like"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR017996",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "MRJP/yellow-related"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR10009:SF7",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GH10609P-RELATED"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR10009",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PROTEIN YELLOW-RELATED"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF03022",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "MRJP"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PRINTS",
+      "id": "PR01366",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "ROYALJELLY"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF101898",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "NHL repeat"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MTRLFMLVCLGIVCQGTTGNILRGESLNKSLPILHEWKFFDYDFGSDERRQDAILSGEYDYKNNYPSDIDQWHDKIFVTMLRYNGVPSSLNVISKKVGDGGPLLQPYPDWSFAKYDDCSGIVSASKLAIDKCDRLWVLDSGLVNNTQPMCSPKLLTFDLTTSQLLKQVEIPHDVAVNATTGKGRLSSLAVQSLDCNTNSDTMVYIADEKGEGLIVYHNSDDSFHRLTSNTFDYDPKFTKMTIDGESYTAQDGISGMALSPMTNNLYYSPVASTSLYYVNTEQFRTSDYQQNDIHYEGVQNILDTQSSAKVVSKSGVLFFGLVGDSALGCWNEHRTLERHNIRTVAQSDETLQMIASMKIKEALPHVPIFDRYINREYILVLSNKMQKMVNNDFNFDDVNFRIMNANVNELILNTRCENPDNDRTPFKISIHL",
+    "length": 432,
+    "molWeight": 48886,
+    "crc64": "9F42BF08D34A1A7B",
+    "md5": "1218FF8DF1B2C2392720BC77A2F07419"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 4,
+      "BIOPHYSICOCHEMICAL PROPERTIES": 1,
+      "SUBUNIT": 1,
+      "SUBCELLULAR LOCATION": 1,
+      "TISSUE SPECIFICITY": 1,
+      "DEVELOPMENTAL STAGE": 1,
+      "INDUCTION": 1,
+      "PTM": 2,
+      "MASS SPECTROMETRY": 6,
+      "DISRUPTION PHENOTYPE": 1,
+      "MISCELLANEOUS": 2,
+      "SIMILARITY": 1,
+      "CAUTION": 1,
+      "WEB RESOURCE": 1
+    },
+    "countByFeatureType": {
+      "Signal": 1,
+      "Chain": 1,
+      "Peptide": 3,
+      "Binding site": 1,
+      "Modified residue": 2,
+      "Glycosylation": 3,
+      "Disulfide bond": 3,
+      "Sequence conflict": 2,
+      "Turn": 10,
+      "Beta strand": 30,
+      "Helix": 12
+    },
+    "uniParcId": "UPI0000003166"
+  }
+}

@@ -1,0 +1,81 @@
+BASE DE CONNAISSANCES « EXPERT PROTÉODIE » — 5 octobre 2026
+
+Ce document relie tout ce qui a été fourni ou produit dans le projet : méthode, vidéos, vocaux, études, dossiers de l'Atlas, choix de l'application. Il reformule des sources ; les affirmations d'intervenants sont attribuées à ceux qui les font. Aucune n'est présentée comme démontrée si elle ne l'est pas.
+
+1. QU'EST-CE QU'UNE PROTÉODIE
+Une protéodie est une suite de notes obtenue en associant une note à chaque acide aminé d'une protéine. Le mot est de Joël Sternheimer (« protéo » pour protéine, « odie » pour musique). La génodique (gènes + mélodique) désigne le domaine qu'il a fondé. Selon ses promoteurs, jouer la mélodie d'une protéine stimulerait sa synthèse ; une mélodie construite « à l'inverse » l'inhiberait. C'est une hypothèse défendue par des intervenants, non établie de façon générale. Ce que l'application garantit, c'est la correspondance séquence vers notes, reproductible. Elle ne garantit aucun effet biologique.
+
+2. LA MÉTHODE DE CONVERSION (TABLES DE NOTES)
+- Table A française (brevet FR2691976A1, 1993), La4 = 440 Hz : Gly = La3 (MIDI 57, 220 Hz) ; Ala = Do4 (60, 261,6 Hz) ; Ser = Mi4 (64, 329,6) ; Pro, Val, Thr, Cys = Fa4 (65, 349,2) ; Leu, Ile, Asn, Asp = Sol4 (67, 392) ; Gln, Lys, Glu, Met = La4 (69, 440) ; His = Si bémol 4 (70, 466,2) ; Phe = Si4 (71, 493,9) ; Arg, Tyr = Do5 (72, 523,3) ; Trp = Ré5 (74, 587,3).
+- Table B (inhibition) : symétrique, note = 134 moins la note de la table A, autour de Sol4 (67). Gly devient Fa5 (77, 698,5 Hz).
+- Variantes US/EP (US20020177186A1, EP0648275B1) : Arg et Tyr = Do dièse 5, Trp = Ré dièse 5 dans les revendications ; B avec Ala = Ré dièse 5 et Gly = Fa dièse 5. L'application les garde séparées de la table A française.
+- La table A française est celle retrouvée dans l'exemple audio MT2 (362 notes concordant à plus ou moins 50 cents). Une vidéo pédagogique (vidéo 4) énonce les mêmes fréquences que la table A ; un test de l'application le vérifie.
+- Acides aminés ambigus : B = D ou N, Z = E ou Q, J = I ou L conservent la note commune ; U (sélénocystéine) est explicitement mentionnée ; X et O n'ont pas de note et bloquent la conversion.
+- Rythme : le brevet évoque périodes et phrasé ; l'application laisse un choix explicite (régulier, motif, durées individuelles, frappes). Aucun rythme « thérapeutique » validé n'a été trouvé. Le fichier Lab propose 0,25 s par note, comme repère pratique tiré de MT2.
+- Timbre : le brevet parle d'un timbre propre à la séquence. L'application propose des profils d'écoute (Référence sinusoïde pure, Velours, Bois, Piano, Harpe) qui changent timbre et enveloppe, pas les fréquences ni le rythme.
+
+3. LA THÉORIE TELLE QUE PRÉSENTÉE (À ATTRIBUER)
+Selon les vidéos 1, 4 et 5 : la relation de de Broglie relie masse et fréquence ; Sternheimer a relevé des rapports musicaux entre masses de particules élémentaires, puis transposé l'idée aux acides aminés. Lors de l'assemblage de la protéine sur le ribosome, chaque acide aminé émettrait un signal (« onde d'échelle »), transposé ensuite dans l'audible. La synchronisation de signaux proches expliquerait la résonance. Ces explications viennent des promoteurs ; aucune mesure indépendante n'est incluse dans les documents du projet.
+Constats annoncés dans la vidéo 5 : sur environ 2 500 protéines humaines, les intervalles musicaux entre acides aminés consécutifs ressemblent à ceux de la musique usuelle (demi-ton, unisson, triton chez les espèces plus anciennes). À interpréter avec prudence.
+
+4. L'ENTREPRISE ET LE TERRAIN (GÉNODIX)
+Génodix commercialise des diffuseurs sonores pour vigne, maraîchage, arboriculture. Résultats déclarés (reportage vidéo 1 et conférence vidéo 5) : Esca de la vigne, bilan de dix ans sur 911 parcelles, plus d'un million de ceps, 260 hectares, baisse moyenne de mortalité d'environ 50 % selon l'intervenant, avec des parcelles en hausse certaines années ; cartes de taches sur grappes en cercles autour de l'appareil, effet qui disparaît vers 150 m. Le reportage cite 150 pieds morts contre 850 l'année précédente sur une parcelle et un engagement de remboursement si la baisse est inférieure à 30 %. Ce sont des résultats déclarés par l'entreprise, sans publication indépendante. L'intervenant de la vidéo 5 reconnaît que le terrain est peu répétable, que les comparaisons sont difficiles et que la méthode vise la tolérance entre l'organisme et le pathogène, pas l'éradication. La société dit ne pas communiquer sur la santé humaine.
+La génodique n'est pas reconnue par l'INRA ni le CNRS d'après le reportage ; un biologiste connu, Jean-Marie Pelt, y est présenté comme y voyant une piste.
+
+5. CE QUI EST PUBLIÉ
+- Prévost et al., Heliyon 6(9) e04991, 2020, DOI 10.1016/j.heliyon.2020.e04991 : pousses de pois en stress hydrique, deux fragments de déhydrines convertis en notes, témoin avec les mêmes notes dans un ordre aléatoire, répartition à l'aveugle. Le fragment DHN-cog (25 aa) a été associé à un poids frais supérieur ; le fragment consensus (19 aa) n'a pas augmenté le poids, certaines bandes de déhydrines étant plus abondantes. Résultats préliminaires. Deux auteurs sont affiliés à Genodics ; la déclaration de conflits d'intérêts de l'article dit « aucun ».
+- Orhan et Gulbahar, Clinical and Investigative Medicine 39(6), 2016 : expériences sur E. coli ; source citée dans les recherches du projet.
+- Les autres études végétales sélectionnées portent sur du bruit blanc, des sons purs ou des ultrasons et ne testent pas le codage de Sternheimer. Une étude d'ultrasons rapporte aussi deux maladies sans effet protecteur.
+- Dans les documents fournis (article Nexus n°48, 2007), les témoignages individuels n'ont ni protocole ni effectif ; ils ne sont pas des preuves.
+
+6. LES CINQ VIDÉOS
+Vidéo 1 — France 3 Centre-Val de Loire, « La génodique » (18 min) : reportage sur Génodix (vigne, maraîchage, endives, huîtres), biographie de Sternheimer (ancien chanteur sous le nom d'Évariste), chiffres de terrain déclarés.
+Vidéo 2 — Studio Rezo, « Protéodie n°1 pour tomates, haricots et concombres » (4 min 35) : musique seule. Analyse audio : morceau polyphonique, basse grave dominante (Do, Fa, La), notes tenues et arpèges aigus, environ 85 BPM, durée de note médiane 0,24 s ; la suite d'acides aminés et la protéine ne sont pas récupérables de façon fiable. Détail dans recherche/analyse-video2.txt.
+Vidéo 3 — Polynésie la 1ère (2 min 18) : essai sur salades, tomates, vanille, quatre boîtiers sur deux hectares ; résultats non publiés.
+Vidéo 4 — exposé pédagogique sur haricots verts nains (14 min) : table de fréquences conforme à la table A ; expériences sur la croissance (stimulée +23 cm contre +4 cm pour le témoin à J+8 ; optimum de 5 minutes d'exposition ; plus de croissance à 120 dB qu'à 50 dB). Effectifs, aveugle et statistiques non précisés ; 120 dB est dangereux pour l'oreille. Valeur pédagogique, pas probante.
+Vidéo 5 — conférence Aquitaine Biodynamie (1 h 36) : théorie, pois 2020, Esca sur dix ans, limites reconnues, timbre, santé humaine non revendiquée.
+
+7. CE QUE L'APPLICATION PERMET
+- Rechercher une protéine par son nom (par exemple cytochrome c, CYCS) dans l'Atlas hors ligne ou dans UniProt, et en jouer la protéodie.
+- Garder la traçabilité : organisme, accession, version de séquence, fragment, source.
+- Choisir le timbre (sinusoïde pure par défaut, Velours, Bois, Piano échantillonné, Harpe), le rythme, lier les croches répétées en notes plus longues.
+- Exporter en WAV, MIDI, CSV, JSON ; enregistrer des projets ; interroger l'expert sur la méthode, les vidéos et les dossiers.
+- Rechercher partout avec ⌘K ou Ctrl+K : pages, sujets, protéines, timbres, recherche UniProt, question à l'expert.
+- Détecter la période d'une séquence (démarche du brevet : répétitions de notes et de contours, test statistique) et appliquer un motif de durées suggéré ; l'appli ne propose une période que si elle se détache nettement (par exemple 6 notes pour le collagène I, rien de net pour le cytochrome c humain).
+- Voir le code de couleurs du brevet sous chaque résidu de la séquence.
+- La liaison des croches répétées existe mais est désactivée par défaut.
+- Phrasé du brevet (mode rythmique) : période choisie, détectée, déduite des cadences ou 8 par défaut ; cellule de durées 1…1-2-4 (doubles croches puis croche et noire en fin de période, comme l'exemple du cytochrome c) ; cadences allongées (G-G, F puis S en stimulation ; fin des suites R/Y en inhibition) ; temps forts en début de mesure ; mesure affichée (6/8 pour une période de 8) ; tempo suggéré plus rapide quand la séquence se répète. Bouton « Doubles croches à … BPM ».
+- Sens inverse : lecture de la molécule à rebours, comme le brevet le conseille.
+- Timbre du brevet : harmoniques déduits de la répartition des notes de la molécule par rapport à la composition moyenne des protéines ; l'application indique le timbre naturel le plus proche (pour le cytochrome c : orgue, tonique la, comme dans le brevet).
+- Piano échantillonné avec résonance longue (effet de pédale) et étouffement d'une note rejouée ; harpe plus nette.
+- Chat de l'expert : le brevet FR 2 691 976 est la source prioritaire ; les pages web et synthèses IA transmises sont des sources secondaires vérifiées contre lui.
+
+8. LES DOSSIERS DE L'ATLAS
+- Collagène : COL1A1 et COL1A2 codent les chaînes alpha1 et alpha2 du collagène I (2:1) ; ce sont des précurseurs, pas la fibre mature.
+- DMT : molécule non protéique ; les enzymes INMT et DDC sont explorables ; la capacité in vitro de l'INMT ne prouve ni production humaine mesurée ni effet du son.
+- Cannabinoïdes : CB1 (CNR1) et CB2 (CNR2) sont des récepteurs protéiques ; anandamide et 2-AG sont des lipides sans séquence.
+- Cytochrome c (CYCS) : protéine mitochondriale de transfert d'électrons ; sa libération participe à l'apoptose ; séquence de 105 aa, chaîne mature 2–105.
+- Apiculture : aucune étude de protéodie sur Apis mellifera ou Varroa trouvée ; quatre protéines (Vg Q868N5, MRJP1 O18330, défensine-2 Q5MQL3, apidaecine Q06602) ; douze publications sur vibrations, immunité, Varroa.
+- Végétal : stress hydrique, défenses, photosynthèse ; six études ; ERD10 (P42759) et Rubisco petite sous-unité (P10797) d'Arabidopsis proposées pour exploration seulement ; aucune étude ne montre qu'elles remplacent un produit phytosanitaire.
+- MT2 : récepteur MTNR1B (P49286, 362 aa), exemple audio de référence.
+
+9. ÉCOUTE ET ACOUSTIQUE
+Une note assignée est une fréquence fondamentale. Le timbre, l'enveloppe, l'enceinte et la pièce changent niveau et couleur, pas la note nominale à vitesse normale. Le WAV exporté est mono PCM 48 kHz 16 bits ; le MIDI exige le diapason 440 Hz. Piano et harpe sont des approximations de synthèse qui résonnent après la frappe. Les Hz affichés sont calculés, pas mesurés à la sortie de l'enceinte.
+
+10. RÈGLES DE COMMUNICATION DE L'EXPERT
+- Toujours distinguer méthode (reproductible) et effet biologique (rapporté ou non démontré).
+- Attribuer les chiffres de terrain à Génodix et à leurs porte-parole.
+- Aucun conseil de traitement pour une personne, un animal ou une culture ; aucun diagnostic ; pour la santé, renvoyer vers un professionnel.
+- Dire clairement quand les sources du projet ne répondent pas à une question.
+
+11. QUESTIONS COURANTES
+Pourquoi plusieurs acides aminés ont-ils la même note ? Parce que leurs masses voisines les regroupent en 9 hauteurs dans la table A (par exemple Pro, Val, Thr, Cys = Fa).
+Pourquoi la table B ? Elle est la symétrique de la table A autour de Sol4 et sert, selon la méthode, à l'inhibition.
+Le rythme est-il imposé ? Non : c'est un choix musical explicite dans l'application.
+Les chiffres de Génodix sont-ils prouvés ? Ils sont déclarés par l'entreprise ; une étude publiée existe sur le pois (2020), avec résultats préliminaires.
+Peut-on s'en servir pour soigner ? L'application n'en donne aucune consigne ; l'effet sur la santé n'est pas établi.
+Comment être rappelé d'écouter ? Accueil, Programme de la journée, bouton « Rappels » (aussi dans Paramètres) : cocher les moments et l'heure, puis « Ajouter au calendrier » (alerte chaque jour, même appli fermée) ou activer les notifications de l'appli (quand elle est ouverte ; sur iPhone, l'ajouter d'abord à l'écran d'accueil).
+Qu'est-ce que l'écoute immersive ? Un mode plein écran (bouton à quatre coins sur la carte Suggestion, « Immersif » dans Reprendre ou le Studio) : le cadre se resserre au format téléphone et une carte affiche les notes jouées, le résidu en cours et la progression. Échap pour revenir.
+
+12. LIMITES ET POINTS OUVERTS
+Huit anciennes sorties ChatGPT restent inaccessibles ; l'application actuelle est une nouvelle implémentation. Les transcriptions sont automatiques, sans relecture humaine. La protéine de la vidéo 2 n'est pas connue. Piano et harpe restent à régler à l'oreille. Aucun essai avec une vraie clé API n'a encore été fait.

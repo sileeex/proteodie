@@ -1,0 +1,47 @@
+BREVET FR 2 691 976 A1 — SOURCE DE RÉFÉRENCE PRIORITAIRE
+
+Titre : « Procédé de régulation épigénétique de la biosynthèse des protéines par résonance d'échelle ». Inventeur et demandeur : Joël Sternheimer. Dépôt : 4 juin 1992. Mise à disposition du public : 10 décembre 1993. 34 pages (description, 12 revendications, 4 figures, rapport de recherche). Ce document est la source primaire de la méthode : en cas de désaccord avec une vidéo, un article ou une synthèse, c'est lui qui fait foi sur ce que la méthode décrit. Il décrit la méthode et des observations de l'inventeur ; il ne contient aucune étude contrôlée ni donnée chiffrée vérifiable sur les effets.
+
+IDÉE GÉNÉRALE
+Le procédé consiste à transposer en sons la succession des vibrations quantiques associées à l'élongation d'une protéine, c'est-à-dire l'ajout d'un acide aminé après l'autre sur le ribosome. Selon le brevet, jouer cette suite « en phase » avec l'élongation stimulerait la synthèse de la protéine et en régulariserait le rythme ; la jouer « en opposition de phase » la diminuerait. Un second effet, par transposition en couleurs de la structure repliée, stabiliserait le résultat. Ce sont des affirmations de l'inventeur.
+
+THÉORIE ANNONCÉE (ONDES D'ÉCHELLE)
+Selon l'inventeur, un acide aminé fixé sur son ARN de transfert, puis sur le ribosome, se comporte comme une onde dont la longueur dépasse sa taille. Ces ondes d'échelle se synchroniseraient sur une même gamme musicale, universelle à l'approximation de la gamme tempérée à cause de la répartition particulière des masses des acides aminés. Elles imposeraient des contraintes de type musical à la succession des fréquences : peu de dissonances, faibles écarts mélodiques, et des périodes qui ponctuent la séquence. Prédiction avancée : les protéines les plus sensibles aux facteurs épigénétiques auraient les propriétés musicales les plus nettes. Aucune mesure indépendante n'est fournie dans le brevet.
+
+LE CODE DES NOTES (STIMULATION)
+Chaque acide aminé reçoit une note, obtenue par minimisation d'une « distance harmonique » à partir des fréquences propres proportionnelles aux masses, puis transposition dans l'audible. À l'approximation de la gamme tempérée : Gly = la grave (220 Hz) ; Ala = do ; Ser = mi ; Pro, Val, Thr, Cys = fa ; Leu, Ile, Asn, Asp = sol ; Gln, Lys, Glu, Met = la ; His = si bémol ; Phe (et SeC) = si ; Arg, Tyr = do aigu ; Trp = ré aigu. C'est la table A de l'application (version française de 1993). Les valeurs exactes dépendraient de la population d'ARN de transfert et pourraient être recalculées au cas par cas.
+
+LE CODE D'INHIBITION
+Il est obtenu par symétrisation des logarithmes des fréquences autour de la valeur centrale (le sol). Notes données : Trp = do ; Arg, Tyr = ré ; Phe et SeC = mi bémol ; His = mi ; Gln, Lys, Glu, Met = fa ; Leu, Ile, Asn, Asp = sol ; Pro, Val, Thr, Cys = la ; Ser = si bémol ; Ala = ré aigu ; Gly = fa aigu. C'est la table B de l'application. La revendication 3 le formule comme les notes symétriques du code de stimulation par rapport au sol central.
+
+RYTHME, PÉRIODES ET DURÉES DES NOTES
+Le brevet ne fixe pas un tempo ou une durée de note universels. Il décrit une démarche en plusieurs étapes :
+- On cherche la ou les périodes musicales de la molécule : cadences visibles (par exemple G-G, ou F suivi de S, cadence de fin du peptide signal en stimulation, suites de R ou Y en inhibition), puis calculs d'autocorrélation sur les notes, sur les contours mélodiques (signes des variations), ou sur les distances harmoniques.
+- On rectifie les périodes pour que les passages en rapport retombent à la même place dans la mesure ; on en déduit les durées individuelles des notes. Le brevet compare cet ajustement du phrasé à la mesure à l'allongement des voyelles dans un texte chanté.
+- On contrôle le style rythmique par la distribution des bases de l'ADN, en particulier la base en troisième position des codons, et par comparaison avec des molécules déjà décodées de même style.
+- Le tempo découle du style rythmique ; il est en général d'autant plus rapide que la séquence est redondante, par exemple pour les protéines fibreuses.
+Les exemples du brevet : le cytochrome c présente une période de 8 notes (valeurs relatives 1-1-1-1-1-1-2-4, soit six doubles croches, une croche et une noire, en rythme 6:8), avec des passages en 4/8 et en 6/8 pour la sous-unité III de la cytochrome oxydase ; l'histone 4 se décode à quatre temps avec une période de 7. Le matériel conseillé pour ces opérations est un clavier avec touche « one key play » ou un ordinateur qui fait défiler les notes pour ajuster à l'oreille.
+
+TIMBRE
+Il serait propre à chaque molécule : on ajuste la répartition des notes de la protéine à la répartition moyenne de toutes les protéines, on en déduit quels harmoniques sont amplifiés ou atténués, puis on choisit le timbre naturel le plus proche dans une palette d'instruments. Exemples cités : cytochrome c, timbre d'orgue à plusieurs registres ; myosine, timbre de trompette ; histone 4, flûte de pan.
+
+COULEURS
+Un code de couleurs, déduit des fréquences par une formule d'échelle, complète le son : Gly = rouge sombre, Ala = vermillon, Ser = orangé, Pro, Val, Thr, Cys = ocre, Leu, Ile, Asn, Asp = citron, Gln, Glu, Lys, Met = vert, His = émeraude, Phe = bleu, Arg, Tyr = indigo, Trp = violet. L'application n'implémente pas les couleurs.
+
+PRÉCAUTIONS ET PRUDENCE DÉCRITES PAR LE BREVET
+- Il recommande de décoder aussi la molécule dans le sens inverse, car beaucoup de molécules ont un sens de décodage privilégié.
+- Il avertit de contre-indications en cas d'excès de stimulation, par exemple de la prolactine chez la vache, et de ne pas arrêter brutalement une stimulation en cours de cycle (tomates).
+- Il insiste sur la nécessité de bien connaître le rôle métabolique des molécules avant un emploi responsable.
+- Il note que la longueur minimale d'une séquence active serait de l'ordre d'un peptide signal (quelques à quelques dizaines d'acides aminés) et que l'action pourrait apparaître en quelques secondes ou minutes ; l'intégration complète pourrait prendre plus de temps.
+
+OBSERVATIONS RAPPORTÉES PAR L'INVENTEUR (NON CHIFFRÉES NI VÉRIFIÉES ICI)
+Vache : écoute de transpositions de la prolactine et de deux protéines du lait pendant 15 jours, quantité relative de petit-lait divisée par 3 selon l'inventeur. Tomates : augmentation de taille et de nombre de fruits d'un facteur d'environ 3,5. Effets rapportés par des auditeurs sur des personnes (par exemple une envie de chocolat à l'écoute de l'histone 4). Aucun protocole, effectif ni statistique n'est donné.
+
+REVENDICATIONS (RÉSUMÉ)
+1 : procédé en quatre étapes — code note par acide aminé, périodes par repérage des séquences homologues, durées par ajustement du phrasé à la mesure, timbre par ajustement de la répartition des notes. 2 : code de stimulation. 3 : code d'inhibition. 4 : transposition colorée complémentaire. 5 et 6 : codes de couleurs. 7 : partitions, représentations colorées et enregistrements sur tout support. 8 et 9 : applications agro-alimentaires, environnementales, textiles, thérapeutiques ou préventives. 10 à 12 : caractérisation des protéines à réguler par homologies et anti-homologies musicales entre protéines.
+
+CE QUE LE BREVET NE DIT PAS
+Il ne donne ni tempo en battements par minute, ni durée d'écoute quotidienne recommandée, ni volume, ni protocole de diffusion. Les chiffres de ce type (par exemple 5 minutes par jour, 120 noires par minute) viennent d'articles et de pratiques de terrain, pas du brevet.
+
+LIEN AVEC L'APPLICATION
+La table A française et la table B sont celles de ce brevet. Le rythme de l'application est un choix explicite de l'utilisateur (régulier, motif, durées individuelles) : le brevet décrit un phrasé propre à chaque protéine, obtenu par analyse des périodes, que l'application n'implémente pas. Les profils sonores sont des adaptations d'écoute, pas la recherche de timbre décrite par le brevet.

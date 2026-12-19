@@ -1,0 +1,61 @@
+LE LABO DE PROTÉODIE — guide et méthode (8 octobre 2026)
+
+1. À QUOI SERT LE LABO
+Le Labo est une page à part, sobre et scientifique : https://proteodie-studio.vercel.app/labo (aussi en dernier dans le Menu de l'application). Il reprend et prolonge le prototype Lab 4.4 de son auteur, chercheur en protéodie. À gauche, les réglages (menus déroulants) ; à droite, les deux voix d'une même protéine côte à côte : la voix A, dite de stimulation (table A du brevet FR 2 691 976, revendication 2), et la voix B, dite d'inhibition (table B : note MIDI = 134 − note A, revendication 3). En dessous, des onglets : Notes, Durées, CDS et codons, Homologie, Rythme, Hypothèses, Carnet, Méthode.
+
+2. EXEMPLES ET POURQUOI
+Érythropoïétine (EPO) : exemple de départ du Lab 4.4, peptide signal 1–27 puis chaîne mature, CDS disponible. Cytochrome c : la protéine du brevet, référence du rythme. Récepteur de la mélatonine MT2 : protéine longue, montre l'effet du plan d'écoute. Défensine 2 de l'abeille : courte, pratique pour tester les durées. Apidaecines : précurseur répétitif, des périodes apparaissent. Insuline : très conservée entre espèces, bon cas d'homologie. Spike du SARS-CoV-2 : très longue, test des fragments.
+
+3. TEMPO
+Notes par seconde = tempo (BPM) / 60 / valeur de la note. À 120 BPM en croches : 4 notes par seconde, l'allure conseillée pour commencer (4 à 5). Le tempo se change pendant la lecture.
+
+4. DURÉES : LE « TEMPS D'INTÉGRATION » (HYPOTHÈSES)
+Cinq modes : uniforme (méthode du brevet) ; masse du résidu (masse / masse moyenne, borné entre ×0,5 et ×1,6 : le tryptophane, 186 Da, dure plus que la glycine, 57 Da) ; nombre de codons synonymes (1 + 0,15 × (4 − nombre) : méthionine et tryptophane ×1,45) ; codons réels de la CDS ; personnalisé (tableau des 20 acides aminés). Le mode CDS suit l'idée d'un temps d'assimilation ribosomique : un codon rare attendrait plus longtemps son ARNt. Facteur = 1 + force × (1 − w), où w est l'adaptation relative du codon (fréquence du codon / fréquence de son synonyme le plus employé chez l'humain, base Kazusa). Force faible 0,3, moyenne 0,6, forte 1. Ce sont des pistes de recherche, pas des règles du brevet ni des faits établis.
+
+5. CDS ET CODONS
+Le bouton « Trouver la CDS » lit les références EMBL de la fiche UniProt, télécharge les séquences codantes sur ENA et ne retient que celle dont la traduction (code génétique standard) est identique à la protéine ; les variantes sont écartées et signalées. On peut aussi coller une CDS. Le Labo affiche le taux de GC, le GC en troisième position, l'indice CAI, l'usage relatif des codons (RSCU) et les codons rares du fragment. Exemple : pour l'EPO humaine, une référence ENA diffère d'un acide aminé et est écartée ; la suivante (ARNm BC093628) est conforme, CAI 0,78.
+
+6. HOMOLOGIE ENTRE ESPÈCES
+Le brevet relève que des protéines homologues donnent des mélodies voisines. Le Labo aligne le fragment avec la même protéine chez une autre espèce (alignement global de Needleman-Wunsch, BLOSUM62, trous −11/−1) et compare : identité des résidus, similarité, notes identiques sur les colonnes alignées, part due aux notes partagées (Leu, Ile, Asn et Asp donnent tous Sol), mouvements mélodiques de même sens. Exemple : EPO humaine contre souris, 78,8 % d'identité des résidus, 82,3 % de notes identiques, 82,7 % de mouvements de même sens. On peut écouter les deux à la suite, ou « en duo aligné » : les deux espèces jouées ensemble colonne par colonne, à l'unisson là où les notes sont identiques ; une matrice de points montre les régions conservées, et « Comparer toutes les espèces » classe toutes les espèces trouvées. On peut exporter l'alignement.
+
+7. RYTHME (MOTEUR DU LAB 4.4)
+Le moteur reproduit les 24 comptes du tableau du cytochrome c du brevet. Il cherche des répétitions de notes et de contours, les compare à 128 mélanges, et propose un témoin régulier et des découpages en phrases, à écouter 12 secondes puis appliquer à une voix. Une valeur p n'est jamais une probabilité d'efficacité.
+
+8. HYPOTHÈSES À TESTER
+Écoute à l'aveugle (20 s d'une voix au hasard, score comparé au hasard par un test binomial, 8 essais minimum) ; témoin mélangé (mêmes acides aminés, ordre aléatoire) ; sens inverse ; précurseur ou chaîne mature ; mode de durée ; phrasé du brevet ; conservation entre espèces.
+
+9. FUSION, PLAN D'ÉCOUTE, LIMITE, CARNET, LIEN
+Fusion des notes identiques consécutives (2 croches = noire). Plan d'écoute de 1 à 5 passages ou jusqu'à 1 à 5 minutes. Compteur du jour avec limite de 5 minutes par défaut (précaution demandée par l'auteur du Lab, pas une dose). Chaque écoute va dans le carnet avec ses réglages, un ressenti de 1 à 5 et un commentaire ; export CSV. « Copier le lien » rouvre exactement les mêmes réglages. Chaque voix s'exporte en WAV, MIDI ou CSV, s'enregistre dans Projets ou s'ouvre dans le Studio ; depuis le Studio, le bouton « Labo » ouvre la protéine en cours dans le Labo.
+
+10. VUE D'ENSEMBLE, 3D ET TABLEAU DE BORD
+Les réglages de gauche sont des sections repliables qui affichent leur valeur en résumé (par exemple « Tempo · 120 BPM · 4 n/s »). L'onglet Vue d'ensemble réunit : la structure 3D prédite par AlphaFold (squelette des atomes Cα, coloré par la note A ou B ou par la confiance pLDDT ; le résidu joué s'allume ; clic sur un résidu pour l'écouter), les profils le long de la séquence (mélodie, hydropathie de Kyte-Doolittle sur 9 résidus, rareté des codons, durée de chaque note, avec un trait qui suit la lecture), la composition comparée à une protéine moyenne, l'histogramme des notes en A et en B (le miroir renverse le registre), les intervalles mélodiques et la part du temps par acide aminé.
+
+11. OUTILS REPRIS DU LAB 4.4
+Diapason (400 à 480 Hz ; le MIDI exige 440 Hz), articulation (legato, normal, détaché, staccato), volume, motif rythmique personnalisé (ex. « 1 1 2 »), prise au clavier (on tape le rythme à l'Espace ; le motif tapé se répète sur toute la protéine), durées note par note (un facteur par note), export et import d'une séance complète en JSON (réglages et carnet).
+
+12. LIENS AVEC LE RESTE DU SITE, RAPPORT ET COMPARAISONS
+Dans « Protéine », le menu « Sujet de l'Explorer » reprend les dossiers de l'application (collagène, cannabinoïdes, mélatonine, abeilles, végétal…) et propose leurs protéines. Le bouton « Rapport » télécharge une page imprimable (en PDF depuis le navigateur) avec la protéine, les réglages, le lien pour rouvrir, les voix, les graphiques, la CDS, l'homologie, le rythme, l'écoute à l'aveugle et le carnet. Dans « Hypothèses », « Comparer deux réglages » joue 15 secondes avec chaque réglage (uniforme ou masse, codons synonymes, codons réels, fusion des notes, phrasé du brevet, tempo +25 %, voix A ou B), dans un ordre tiré au hasard si l'on veut ; la préférence est notée dans le carnet.
+
+13. SUR TÉLÉPHONE
+Une barre fixe en bas permet de lancer la stimulation (A) ou l'inhibition (B) d'un geste, d'ouvrir les réglages (un tiroir qui monte du bas, avec toutes les sections) et de descendre vers les analyses. En haut de page, un bloc de réglages rapides donne le tempo (boutons − et +, curseur), le mode de durée, le plan d'écoute et les options fusion, phrasé du brevet, inverse et mélangé.
+
+14. BARRE DE COMMANDE ET ASSISTANT
+En haut du Labo, une barre accepte des demandes en français : « insuline humaine, 5 notes par seconde, durées par vrais codons, compare avec la souris, écoute les deux ». Les demandes simples (protéine, tempo, notes par seconde, valeur de note, durées, fragment, fusion, phrasé, motif, sens inverse, témoin mélangé, timbre, passages, minutes, table FR ou US, transposition, diapason, onglet, comparaison d'espèce, lecture) sont comprises sans connexion. Les demandes libres et les questions passent par l'assistant IA (code d'accès du Chat requis). Chaque réglage appliqué s'affiche avec une coche ; ce qui échoue est signalé.
+
+15. ESSAI PERSONNEL EN AVEUGLE (N-OF-1)
+Onglet « Essai personnel » : on choisit ce que l'on note (énergie, calme, sommeil…), la voix et le nombre de séances. Pour chaque séance, le Labo tire au sort, par blocs de deux, la vraie protéodie ou un témoin (mêmes acides aminés et mêmes durées, ordre mélangé), sans le dire. On note son état avant et après (0 à 10). Au bout de 4 séances au moins, on peut lever l'aveugle : le Labo compare les variations moyennes (vraie contre témoin) par un test de permutation. Un tel essai sur une personne aide à décider pour soi ; il ne prouve pas un effet général.
+
+16. STRUCTURE 3D : HÉLICES ET FEUILLETS
+La couleur « hélices / feuillets » estime la structure secondaire à partir de la seule géométrie des atomes Cα d'AlphaFold (hélice α : distances i→i+3 et i→i+4 typiques ; brin β : chaîne étirée). Les lettres N et C marquent le début et la fin de la chaîne. Au survol, une étiquette donne le résidu, ses notes A et B, le codon, la confiance et l'hydropathie.
+
+17. ANNOTATIONS UNIPROT ET MOTIFS
+La vue d'ensemble affiche les annotations UniProt de la protéine (domaines, régions, répétitions, peptide signal, propeptides, chaînes, segments transmembranaires, hélices et brins observés expérimentalement, sites actifs et de liaison, résidus modifiés, glycosylations, ponts disulfure). Un clic sur une région ou sur son bouton limite l'écoute à ce fragment, par exemple la chaîne B de l'insuline (25–54). La 3D peut être colorée par domaine. Un encadré liste les motifs mélodiques récurrents : suites de 4 à 10 notes qui reviennent à l'identique, avec leurs positions, chacune écoutable. La fiche Protéine indique la provenance (fiche Swiss-Prot ou TrEMBL, versions de la fiche et de la séquence, date de récupération).
+
+18. ASSISTANT
+Le bouton « Assistant » (en haut, et dans la barre du bas sur téléphone) ouvre une conversation sur le côté. On écrit en français ce que l'on veut régler, comparer ou comprendre ; le Labo applique uniquement les réglages demandés et les liste (coche verte : fait ; croix rouge : impossible, avec la raison).
+
+19. FICHE, PRÉRÉGLAGES, ANNULER, SUIVI
+Onglet « Fiche » : fonction, localisation, tissus, maladies (OMIM), sous-unités et modifications, Gene Ontology, mots-clés, références croisées (PDB, Pfam, InterPro, Reactome, STRING, Ensembl) et publications PubMed, lus en direct dans UniProt. L'assistant s'en sert pour répondre aux questions sur la protéine ; il peut aussi chercher des protéines liées à un sujet (UniProt + PubMed) et les charger. Section « Préréglages » : réglages intégrés (brevet strict, phrasé du brevet, Lab 4.4, temps d'intégration par vrais codons, méditatif) et réglages enregistrés par l'utilisateur, applicables à n'importe quelle protéine. Boutons « Annuler » et « Rétablir » (⌘Z, ⇧⌘Z) pour revenir sur un réglage. Le carnet montre le temps d'écoute des 14 derniers jours (avec la limite) et le temps par protéine. Dans l'onglet Homologie, les deux mélodies sont superposées, colonne par colonne, avec les notes identiques surlignées.
+
+20. LIMITES
+Outil d'exploration musicale. Seules les tables A et B viennent du brevet ; durées, plans et phrasés proposés sont des hypothèses. Aucun effet biologique ou thérapeutique n'est établi. Ne pas modifier un traitement sur la base d'une écoute.

@@ -1,0 +1,656 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q5MQL3",
+  "uniProtkbId": "DEF2_APIME",
+  "entryAudit": {
+    "firstPublicDate": "2010-06-15",
+    "lastAnnotationUpdateDate": "2026-09-02",
+    "lastSequenceUpdateDate": "2005-02-01",
+    "entryVersion": 64,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 2.0,
+  "organism": {
+    "scientificName": "Apis mellifera",
+    "commonName": "Honeybee",
+    "taxonId": 7460,
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Ecdysozoa",
+      "Arthropoda",
+      "Altocrustacea",
+      "Allotriocarida",
+      "Hexapoda",
+      "Insecta",
+      "Pterygota",
+      "Neoptera",
+      "Eumetabola",
+      "Endopterygota",
+      "Hymenoptera",
+      "Apocrita",
+      "Aculeata",
+      "Apoidea",
+      "Anthophila",
+      "Apidae",
+      "Apis"
+    ]
+  },
+  "proteinExistence": "2: Evidence at transcript level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "value": "Defensin-2"
+      }
+    },
+    "flag": "Precursor"
+  },
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000255",
+              "source": "PROSITE-ProRule",
+              "id": "PRU00710"
+            }
+          ],
+          "value": "Antibacterial peptide mostly active against Gram-positive bacteria"
+        }
+      ],
+      "commentType": "FUNCTION"
+    },
+    {
+      "commentType": "SUBCELLULAR LOCATION",
+      "subcellularLocations": [
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00710"
+              }
+            ],
+            "value": "Secreted",
+            "id": "SL-0243"
+          }
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "value": "Low expression in head and thorax"
+        }
+      ],
+      "commentType": "TISSUE SPECIFICITY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000255",
+              "source": "PROSITE-ProRule",
+              "id": "PRU00710"
+            }
+          ],
+          "value": "Belongs to the invertebrate defensin family. Type 1 subfamily"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    }
+  ],
+  "features": [
+    {
+      "type": "Signal",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 19,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ]
+    },
+    {
+      "type": "Chain",
+      "location": {
+        "start": {
+          "value": 20,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 104,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Defensin-2",
+      "featureId": "PRO_0000394508"
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 64,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 95,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00710"
+        }
+      ]
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 81,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 100,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00710"
+        }
+      ]
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 85,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 102,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00710"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-0044",
+      "category": "Molecular function",
+      "name": "Antibiotic"
+    },
+    {
+      "id": "KW-0929",
+      "category": "Molecular function",
+      "name": "Antimicrobial"
+    },
+    {
+      "id": "KW-0211",
+      "category": "Molecular function",
+      "name": "Defensin"
+    },
+    {
+      "id": "KW-1015",
+      "category": "PTM",
+      "name": "Disulfide bond"
+    },
+    {
+      "id": "KW-0391",
+      "category": "Biological process",
+      "name": "Immunity"
+    },
+    {
+      "id": "KW-0399",
+      "category": "Biological process",
+      "name": "Innate immunity"
+    },
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0964",
+      "category": "Cellular component",
+      "name": "Secreted"
+    },
+    {
+      "id": "KW-0732",
+      "category": "Domain",
+      "name": "Signal"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "15607651",
+        "citationType": "journal article",
+        "authors": [
+          "Klaudiny J.",
+          "Albert S.",
+          "Bachanova K.",
+          "Kopernicky J.",
+          "Simuth J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15607651"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.ibmb.2004.09.007"
+          }
+        ],
+        "title": "Two structurally different defensin genes, one of them encoding a novel defensin isoform, are expressed in honeybee Apis mellifera.",
+        "publicationDate": "2005",
+        "journal": "Insect Biochem. Mol. Biol.",
+        "firstPage": "11",
+        "lastPage": "22",
+        "volume": "35"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [GENOMIC DNA / MRNA]"
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "AY588474",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAT94401.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001011638.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001011638.1"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "Q5MQL3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "Q5MQL3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "FunCoup",
+      "id": "Q5MQL3",
+      "properties": [
+        {
+          "key": "Number of interactors",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "7460.Q5MQL3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PaxDb",
+      "id": "7460-Q5MQL3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EnsemblMetazoa",
+      "id": "NM_001011638",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "NP_001011638"
+        },
+        {
+          "key": "GeneId",
+          "value": "GeneID_413397"
+        }
+      ]
+    },
+    {
+      "database": "GeneID",
+      "id": "413397",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "KEGG",
+      "id": "ame:413397",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CTD",
+      "id": "127064953",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "eggNOG",
+      "id": "ENOG502T7D8",
+      "properties": [
+        {
+          "key": "ToxonomicScope",
+          "value": "Eukaryota"
+        }
+      ]
+    },
+    {
+      "database": "InParanoid",
+      "id": "Q5MQL3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PhylomeDB",
+      "id": "Q5MQL3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000005203",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Linkage group LG16"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005576",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:extracellular region"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:UniProtKB-SubCell"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0042742",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:defense response to bacterium"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:TreeGrafter"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0006959",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:humoral immune response"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:TreeGrafter"
+        }
+      ]
+    },
+    {
+      "database": "CDD",
+      "id": "cd21806",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "DEFL_defensin-like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "3.30.30.10",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Knottin, scorpion toxin-like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR001542",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Defensin_invertebrate/fungal"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR003614",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Knottins"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR036574",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Scorpion_toxin-like_sf"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR13645",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "DEFENSIN"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR13645:SF0",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "DEFENSIN"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF01097",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Defensin_2"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SMART",
+      "id": "SM00505",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Knot1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF57095",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Scorpion toxin-like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS51378",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "INVERT_DEFENSINS"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MKFFVLFAILIAIVHASCASVPKVVYDGPIYELRQIEEENIEPDTELMDSNEPLLPLRHRRVTCDVLSWQSKWLSINHSACAIRCLAQRRKGGSCRNGVCICRK",
+    "length": 104,
+    "molWeight": 11859,
+    "crc64": "C87FA98B4C4ACC67",
+    "md5": "BE56E5EA5CE06FA360D2651A24BC5821"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 1,
+      "SUBCELLULAR LOCATION": 1,
+      "TISSUE SPECIFICITY": 1,
+      "SIMILARITY": 1
+    },
+    "countByFeatureType": {
+      "Signal": 1,
+      "Chain": 1,
+      "Disulfide bond": 3
+    },
+    "uniParcId": "UPI000049F5B6"
+  }
+}

@@ -1,0 +1,8 @@
+import {createServer} from 'node:http';
+import {readFile,stat} from 'node:fs/promises';
+import {dirname,resolve,sep,extname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'dist');
+const port=Number(process.env.PROTEODIE_PORT||4178);
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.txt':'text/plain; charset=utf-8','.csv':'text/csv; charset=utf-8','.pdf':'application/pdf','.mp3':'audio/mpeg','.opus':'audio/ogg','.wav':'audio/wav','.svg':'image/svg+xml','.png':'image/png','.webmanifest':'application/manifest+json'};
+createServer(async(req,res)=>{try{const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);const path=resolve(root,'.'+(pathname==='/'?'/index.html':pathname==='/labo'?'/labo.html':pathname));if(path!==root&&!path.startsWith(root+sep)){res.writeHead(403).end();return;}const s=await stat(path);if(!s.isFile()){res.writeHead(404).end('Introuvable');return;}res.writeHead(200,{'Content-Type':mime[extname(path)]||'application/octet-stream','Content-Length':s.size,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...(process.env.PROTEODIE_CSP?{'Content-Security-Policy':JSON.parse(await readFile(resolve(dirname(fileURLToPath(import.meta.url)),'vercel.json'),'utf8')).headers[0].headers[0].value.replace('; upgrade-insecure-requests','')}:{}),'Referrer-Policy':'no-referrer'});if(req.method==='HEAD')res.end();else res.end(await readFile(path));}catch{res.writeHead(404).end('Introuvable');}}).listen(port,'127.0.0.1',()=>console.log(`Protéodie Studio : http://127.0.0.1:${port}`));

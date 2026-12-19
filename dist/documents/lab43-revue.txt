@@ -1,0 +1,32 @@
+Protéodie Lab 4.3 — revue statique
+
+Copie et preuve
+- [chemin local] : 230916 octets, SHA-256 fe41a95372cfeee95571d3141e52a99b6d586431cb5cbc8630d759728791bbbd.
+- Copie [chemin local] : 230916 octets, même SHA et mêmes octets : True.
+- HTML non exécuté; aucune requête réseau. JSONDecoder.raw_decode a parsé les constantes et extensions littérales, sans eval.
+
+Inventaire complet
+- DEMO P49286/MTNR1B : 362 aa. OFFLINE_PROTEINS : 6 de base + 4 ajoutées = 10 séquences.
+- Research KB : 11+5 protéines = 16; 33+5 sources = 38; 6 cas, 4 sujets. Discovery : 18+10 = 28 entités. Les modifications parsées sont les extensions v4.2.
+- Longueur et SHA-256 locaux des 11 séquences (démo comprise) concordent avec les champs déclarés : True. Le JSON comprend les objets complets avant/après extensions et les séquences.
+
+Pistes demandées
+- Bibliothèque par sujet : Discovery fournit type, alias, protéines reliées, claims/références et conclusion; Research KB fournit thèmes, cas, protéines, sources et limites. Fonctions à reprendre : `ProteodieDiscovery.lookup/select/routeNonProtein`, `ResearchLab.lookup/chooseCase/chooseProtein/launch`.
+- DMT : présent via INMT O95050 et DDC P20711, avec voie déclarée tryptophane→tryptamine→méthylations INMT→DMT. Le fichier précise que cela ne mesure pas la production chez l’humain; rythme propre non documenté, effet sonore non établi.
+- Collagène : seul alias de recherche vers le terme anglais collagen; aucune fiche précise ni séquence COL1A1/COL1A2 hors ligne.
+- Cannabinoïdes/endocannabinoïdes/CNR1/CNR2 : absents des catalogues. Aucun rythme dédié.
+- Apiculture : Apis mellifera, TaxID 7460, est sélectionnable; aucune séquence d’abeille hors ligne.
+- Rythmes : `repeat` ou `exact`, temps en `beats` ou `seconds`; nombres ou fractions. Les boutons 4/5 notes/s signifient 0,25/0,20 s. Le fichier qualifie cela de repère pratique inspiré d’une page MT2, pas de rythme biologique. Capture manuelle des durées via `start/tap` et `applyCapturedDurations`.
+- Mobile : meta viewport et CSS avec breakpoints jusqu’à 550 px; pas de test visuel mobile.
+
+Écarts V2
+- Tables A/B de Lab identiques à V2 historical-a/b sur les résidus partagés. Lab ne présente pas les tables US de V2 (R/Y/W changent en A à 73/73/75); U=71 est équivalent. Lab refuse B/Z/J/X/O quand V2 conserve des équivalences qualifiées.
+- Mapping rythmes : V2 uniform/pattern → Lab repeat+beats; V2 individual → Lab exact+seconds. Un motif Lab répété en secondes ne se transfère pas directement aux facteurs V2.
+- Formats projet incompatibles (Lab `proteodie-lab-project-1`; V2 `proteodie-atelier` v1); champs note différents. Lab pluck/sine, WAV Worker à 44,1 kHz. V2 conserve les profils legacy soft/sine/triangle et ajoute reference/velours/bois via le nouveau rendu partagé à 48 kHz; export WAV plafonné à 600 s. Le moteur V2 peut générer jusqu’à 7 200 s, mais cela ne signifie pas qu’un seul WAV accepte cette durée.
+
+Version, liens, sécurité
+- Fichier `Proteodie_Lab_4_3.html`, titre « Protéodie Lab 4.1 — Explorer et créer », moteur 4.3.0; catalogues 4.2.0 après base 4.1.0, export documentaire encore suffixé `_4_1`. Marqueurs incohérents.
+- 59 URLs externes uniques déclarées; aucune testée en ligne. Références internes cassées : 0. Hashs/longueurs vérifiés localement; URL, dates et constats de sources restent déclarés.
+- Recherche explicite contacte UniProt, puis AlphaFold en secours; origine/chemins filtrés, credentials omis, no-referrer, timeout/annulation. Pas de localStorage/sessionStorage/indexedDB ni innerHTML/eval/new Function repérés. Import JSON limité à 5 Mo; Worker Blob temporaire non lancé.
+
+Livrables : `lab43-extraction.json` (catalogues et séquences exhaustifs) et `lab43-revue.txt`.

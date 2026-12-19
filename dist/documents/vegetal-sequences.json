@@ -1,0 +1,704 @@
+{
+  "date_verification": "2026-10-04",
+  "source": "UniProtKB REST (champs sélectionnés des notices Swiss-Prot), comparés aux FASTA RefSeq NCBI",
+  "note": "Chaque raw contient les champs utiles extraits de la réponse UniProtKB REST, pas la réponse API intégrale. SHA-256 calculé sur la séquence brute en lettres capitales, sans en-tête FASTA ni espaces. Les séquences servent à une écoute exploratoire et ne reproduisent pas les partitions de Prévost et al. (2020).",
+  "proteines": [
+    {
+      "accession": "P42759",
+      "isoforme": "canonique",
+      "longueur": 260,
+      "sha256_sequence": "3fcf9d1dc986e99126f867b3a4ddb4f250a72ba24ae147e4f69bb5c59835fd3e",
+      "refseq": [
+        {
+          "database": "RefSeq",
+          "id": "NP_850947.1"
+        }
+      ],
+      "raw": {
+        "primaryAccession": "P42759",
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "entryAudit": {
+          "firstPublicDate": "1995-11-01",
+          "lastAnnotationUpdateDate": "2026-09-02",
+          "lastSequenceUpdateDate": "1995-11-01",
+          "entryVersion": 158,
+          "sequenceVersion": 1
+        },
+        "organism": {
+          "scientificName": "Arabidopsis thaliana",
+          "commonName": "Mouse-ear cress",
+          "taxonId": 3702,
+          "lineage": [
+            "Eukaryota",
+            "Viridiplantae",
+            "Streptophyta",
+            "Embryophyta",
+            "Tracheophyta",
+            "Spermatophyta",
+            "Magnoliopsida",
+            "eudicotyledons",
+            "Gunneridae",
+            "Pentapetalae",
+            "rosids",
+            "malvids",
+            "Brassicales",
+            "Brassicaceae",
+            "Camelineae",
+            "Arabidopsis"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "ERD10"
+            },
+            "synonyms": [
+              {
+                "value": "LTI29"
+              },
+              {
+                "value": "LTI45"
+              }
+            ],
+            "orderedLocusNames": [
+              {
+                "value": "At1g20450"
+              }
+            ],
+            "orfNames": [
+              {
+                "value": "F5M15.21"
+              },
+              {
+                "value": "F5M15_20"
+              }
+            ]
+          }
+        ],
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Dehydrin ERD10"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Low-temperature-induced protein LTI45"
+              }
+            }
+          ]
+        },
+        "sequence": {
+          "value": "MAEEYKNTVPEQETPKVATEESSAPEIKERGMFDFLKKKEEVKPQETTTLASEFEHKTQISEPESFVAKHEEEEHKPTLLEQLHQKHEEEEENKPSLLDKLHRSNSSSSSSSDEEGEDGEKKKKEKKKKIVEGDHVKTVEEENQGVMDRIKEKFPLGEKPGGDDVPVVTTMPAPHSVEDHKPEEEEKKGFMDKIKEKLPGHSKKPEDSQVVNTTPLVETATPIADIPEEKKGFMDKIKEKLPGYHAKTTGEEEKKEKVSD",
+          "length": 260,
+          "molWeight": 29548,
+          "crc64": "318B6FC6B4A1AE5A",
+          "md5": "8F671C85E16DB7939C5808FF6AE9CC79"
+        },
+        "features": [
+          {
+            "type": "Initiator methionine",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Removed",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "22223895"
+              }
+            ]
+          },
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 2,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 260,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Dehydrin ERD10",
+            "featureId": "PRO_0000100036"
+          },
+          {
+            "type": "Repeat",
+            "location": {
+              "start": {
+                "value": 184,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 204,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "1"
+          },
+          {
+            "type": "Repeat",
+            "location": {
+              "start": {
+                "value": 227,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 247,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "2"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 187,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 184,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 247,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "2 X 21 AA repeats, Lys-rich"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 197,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 216,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 240,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 260,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 26,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 44,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 67,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 102,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 130,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 140,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 148,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 162,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 176,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 187,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 197,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 207,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 2,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 2,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N-acetylalanine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "22223895"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 61,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 61,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P42763"
+              }
+            ]
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 12,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 12,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 8; AAN60289",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "Q",
+              "alternativeSequences": [
+                "H"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 56,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 56,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 3; CAA54705",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "H",
+              "alternativeSequences": [
+                "G"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 119,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 119,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 6; AAK38607",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "G",
+              "alternativeSequences": [
+                "D"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 144,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 144,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 3; CAA54705",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "Q",
+              "alternativeSequences": [
+                "E"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 260,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 260,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 6; AAK38607",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "D",
+              "alternativeSequences": [
+                "G"
+              ]
+            }
+          }
+        ],
+        "_retrievedAt": "2026-10-04T10:49:49.866441+00:00"
+      },
+      "url_uniprot_api": "https://rest.uniprot.org/uniprotkb/P42759.json",
+      "refseq_identique": true,
+      "url_refseq_fasta": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_850947.1&rettype=fasta&retmode=text"
+    },
+    {
+      "accession": "P10797",
+      "isoforme": "canonique",
+      "longueur": 181,
+      "sha256_sequence": "8084a35e321bd4ef44278cb0fe57bc191c7ed3e6e66137920ae22cad76c61967",
+      "refseq": [
+        {
+          "database": "RefSeq",
+          "id": "NP_198658.1"
+        }
+      ],
+      "raw": {
+        "primaryAccession": "P10797",
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "entryAudit": {
+          "firstPublicDate": "1989-07-01",
+          "lastAnnotationUpdateDate": "2026-09-02",
+          "lastSequenceUpdateDate": "2003-01-10",
+          "entryVersion": 182,
+          "sequenceVersion": 2
+        },
+        "organism": {
+          "scientificName": "Arabidopsis thaliana",
+          "commonName": "Mouse-ear cress",
+          "taxonId": 3702,
+          "lineage": [
+            "Eukaryota",
+            "Viridiplantae",
+            "Streptophyta",
+            "Embryophyta",
+            "Tracheophyta",
+            "Spermatophyta",
+            "Magnoliopsida",
+            "eudicotyledons",
+            "Gunneridae",
+            "Pentapetalae",
+            "rosids",
+            "malvids",
+            "Brassicales",
+            "Brassicaceae",
+            "Camelineae",
+            "Arabidopsis"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "RBCS-2B"
+            },
+            "synonyms": [
+              {
+                "value": "ATS2B"
+              }
+            ],
+            "orderedLocusNames": [
+              {
+                "value": "At5g38420"
+              }
+            ],
+            "orfNames": [
+              {
+                "value": "MXI10.14"
+              }
+            ]
+          }
+        ],
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Ribulose bisphosphate carboxylase small subunit 2B, chloroplastic"
+            },
+            "shortNames": [
+              {
+                "value": "RuBisCO small subunit 2B"
+              }
+            ]
+          },
+          "flag": "Precursor"
+        },
+        "sequence": {
+          "value": "MASSMFSSTAVVTSPAQATMVAPFTGLKSSASFPVTRKANNDITSITSNGGRVSCMKVWPPIGKKKFETLSYLPDLSDVELAKEVDYLLRNKWIPCVEFELEHGFVYREHGNTPGYYDGRYWTMWKLPLFGCTDSAQVLKEVEECKKEYPGAFIRIIGFDNTRQVQCISFIAYKPPSFTEA",
+          "length": 181,
+          "molWeight": 20350,
+          "crc64": "AB149EBBF84A1CC2",
+          "md5": "998EE80EE97E99FBD9A3E48FF20DC8CE"
+        },
+        "features": [
+          {
+            "type": "Transit peptide",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 54,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Chloroplast",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "HAMAP-Rule",
+                "id": "MF_00860"
+              }
+            ]
+          },
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 55,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 181,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Ribulose bisphosphate carboxylase small subunit 2B, chloroplastic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "HAMAP-Rule",
+                "id": "MF_00860"
+              }
+            ],
+            "featureId": "PRO_0000031465"
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 6,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 6,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA32701",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "F",
+              "alternativeSequences": [
+                "L"
+              ]
+            }
+          }
+        ],
+        "_retrievedAt": "2026-10-04T10:49:49.999594+00:00"
+      },
+      "url_uniprot_api": "https://rest.uniprot.org/uniprotkb/P10797.json",
+      "refseq_identique": true,
+      "url_refseq_fasta": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_198658.1&rettype=fasta&retmode=text"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createProject,generate} from '../src/engine.mjs';
+import {createStudioProject,readStudioProject,traceabilityHTML,signalSummary,auditionExcerpt,mergeLibraryBackup} from '../src/project.mjs';
+const source={name:'Test <séquence>',sequence:'MRYWG',features:[],source:'FASTA utilisateur'};
+test('Projet v2 : son et carnet conservés, modifications détectées',async()=>{const p=await createStudioProject(source,{},'Essai',{profile:'bois'},{device:'Mac',notes:'Écoute douce'});const q=await readStudioProject(JSON.stringify(p));assert.equal(q.listening.profile,'bois');assert.equal(q.journal.notes,'Écoute douce');for(const mutate of [p=>p.listening.profile='reference',p=>p.journal.notes='faux',p=>p.settings.volume=.9]){const changed=structuredClone(p);mutate(changed);await assert.rejects(readStudioProject(JSON.stringify(changed)),/intégrité/);}});
+test('Projet v1 : notes et timbre explicitement préservés',async()=>{const p=await createProject(source,{timbre:'triangle'},'Ancien');const q=await readStudioProject(JSON.stringify(p));assert.deepEqual(q.notes,p.notes);assert.equal(q.listening.profile,'legacy-triangle');assert.match(q.migration,/v1/);const saved=await createStudioProject(q.source,q.settings,q.title,q.listening,q.journal);assert.equal((await readStudioProject(JSON.stringify(saved))).listening.profile,'legacy-triangle');});
+test('Fiche complète échappe les textes et expose chaque événement',async()=>{const p=await createStudioProject(source,{},'<b>Titre</b>',{profile:'velours'},{notes:'<script>alert(1)</script>'});const html=traceabilityHTML(p);assert.match(html,/&lt;b&gt;Titre/);assert.match(html,/&lt;script&gt;/);assert.ok(!html.includes('<script>alert'));assert.equal((html.match(/<tr><td>/g)||[]).length,5);assert.ok(html.includes(p.integrity.sequence));});
+test('Indicateurs et extrait de comparaison respectent les fréquences et temps',()=>{const r=generate(source,{tempo:60,subdivision:4});const summary=signalSummary(r);assert.equal(summary.min,220);assert.equal(summary.max,587.3295358348151);const clip=auditionExcerpt(r,8);assert.equal(clip.notes.length,2);assert.equal(clip.duration,8);assert.deepEqual(clip.notes.map(n=>n.frequency),r.notes.slice(0,2).map(n=>n.frequency));});
+test('Bibliothèque : restauration répétée sans doublon, conflits conservés, import atomique',async()=>{
+  const p=await createStudioProject(source,{},'Original');p.id='same-id';
+  const backup={format:'proteodie-library',version:2,projects:[p,p]};
+  const first=await mergeLibraryBackup([],backup);assert.equal(first.added,1);assert.equal(first.projects[0].id,p.id);
+  const again=await mergeLibraryBackup(first.projects,backup);assert.equal(again.added,0);
+  const changed=await createStudioProject(source,{tempo:100},'Variante');changed.id=p.id;
+  const conflict=await mergeLibraryBackup(first.projects,{...backup,projects:[changed]});assert.equal(conflict.added,1);assert.notEqual(conflict.projects[0].id,p.id);assert.equal(conflict.projects[1].id,p.id);
+  assert.equal((await mergeLibraryBackup(conflict.projects,{...backup,projects:[changed]})).added,0);
+  const bad=structuredClone(changed);bad.journal.notes='Modification non vérifiée';
+  await assert.rejects(mergeLibraryBackup(first.projects,{...backup,projects:[changed,bad]}),/intégrité/);assert.equal(first.projects.length,1);
+  await assert.rejects(mergeLibraryBackup(Array.from({length:50},(_,i)=>({...p,id:String(i),title:String(i)})),{...backup,projects:[changed]}),/50 projets/);
+});

@@ -1,0 +1,24 @@
+ANALYSE AUDIO — Vidéo 2 « REZO - Protéodie n°1 pour tomates, haricots et concombres » (Studio Rezo, 4 min 35)
+Analyse du 5 octobre 2026 · audio extrait de YouTube, mono 16 kHz · outils : librosa (pYIN, CQT, détection d'attaques). Aucune écoute humaine de vérification.
+
+CE QUI EST MESURÉ
+- Durée analysée : 274,9 s. Tempo estimé par suivi de pulsation : environ 85 BPM (valeur indicative, la pulsation est peu marquée).
+- Niveau moyen : environ -26,7 dB RMS. Centroïde spectral : environ 2,1 kHz, donc un son plutôt brillant malgré une basse dominante.
+- Énergie par registre (CQT, moyenne relative) : Do2–Si2 = 0,154 ; Do3–Si3 = 0,037 ; Do4–Si4 = 0,019 ; Do5–Si5 = 0,014 ; Do6–Si6 = 0,010. L'énergie est concentrée dans le grave.
+- Classes de hauteur les plus énergétiques dans le grave : Fa, Fa dièse, La, Do, La dièse, Mi, Do dièse, Ré.
+- Environ 1 200 attaques détectées ; durée de note médiane d'environ 0,24 s (10e–90e centile : 0,10–0,77 s) pour la voie suivie.
+- Dans le médium, une hauteur domine par plages (Mi4, longuement tenu) ; dans l'aigu, La5 revient souvent (arpèges).
+
+CE QUE CELA PERMET DE DIRE
+- Le morceau est polyphonique : une basse grave, des notes tenues et des motifs rapides plus aigus se superposent. Ce n'est pas une mélodie monophonique d'un acide aminé par note comme l'exemple MT2.
+- Les hauteurs relevées se concentrent sur quelques notes (Do, Ré, Mi, Fa, La dans diverses octaves) : cohérent avec un ensemble restreint de notes de la table A (Do, Mi, Fa, Sol, La, Si bémol…), mais cela ne démontre rien : beaucoup de musiques utilisent ces notes.
+
+CE QUE CELA NE PERMET PAS DE DIRE
+- On ne peut pas retrouver de façon fiable la suite d'acides aminés ni la protéine : plusieurs voix, harmoniques et réverbération faussent un suivi de hauteur unique, et la table A rend plusieurs acides aminés identiques en note (par exemple Pro, Val, Thr, Cys = Fa).
+- Aucune protéine ou séquence n'est annoncée dans la description de la vidéo que j'aie pu exploiter ; le titre évoque des cultures (tomates, haricots, concombres), pas une protéine précise.
+- Aucun effet sur les plantes ne se déduit de l'audio.
+
+POUR ALLER PLUS LOIN
+- Demander à Studio Rezo ou à Génodix quelle protéine a servi et la durée de diffusion.
+- Avec la protéine connue : générer sa protéodie dans l'appli (table A, timbre Référence) et comparer attaque par attaque, comme pour MT2 (recherche/scripts-analyse/compare_mt2.py).
+- Séparer les voix (filtrage par registre) et suivre seulement la voie médiane avant tout alignement avec une séquence.

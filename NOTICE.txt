@@ -1,0 +1,34 @@
+PROTÉODIE STUDIO 2.0 — DÉMARRAGE ET DÉVELOPPEMENT
+
+Utilisation : double-cliquer Lancer Proteodie.command sur Mac ; garder la fenêtre ouverte. Sur Windows, Lancer Proteodie.bat est fourni mais non testé ici. Node.js 20+ requis.
+Le fichier dist/Proteodie_Studio.html est la version portable avec moteur et données intégrés. Conserver dist/documents/ à côté. L’ancien nom Proteodie_Atelier.html est un alias du même fichier. Le mode local via lanceur est celui testé de bout en bout.
+
+Aucune installation de dépendances n’est nécessaire.
+Depuis ce dossier :
+  npm test      vérifie moteur, audio, projets, catalogue et compatibilités
+  npm run build reconstruit dist depuis src et public
+  npm start     sert dist sur http://127.0.0.1:4178/
+
+Structure :
+  src/engine.mjs : séquences, tables, fragments, rythmes, empreintes, exports
+  src/audio.mjs : synthèse des notes commune au lecteur et au WAV
+  src/project.mjs : projets v2, migration v1, bibliothèque et fiche imprimable
+  src/app.mjs : interface, recherche UniProt, lecteur WebAudio, stockage local
+  src/*css : interface responsive, Atlas, Apiculture et Végétal
+  src/catalogue*.mjs, apiculture.mjs, vegetal*.mjs : dossiers et séquences sourcés
+  src/lab-import.mjs : lecture contrôlée du format JSON Lab 4.3
+  src/data.mjs : données scientifiques et snapshots intégrés
+  data/uniprot/ : cinq réponses source complètes de l’API
+  data/catalogue/ : références des séquences complémentaires
+  public/documents/ : fichiers de référence copiés par build
+  tests/*.test.mjs : tests reproductibles
+  build.mjs : assemblage sans outil ni dépendance externe
+  server.mjs : serveur limité à l’interface réseau locale
+
+Le build conserve les sorties existantes et écrase uniquement ses fichiers générés. Après modification d’un document de recherche, mettre à jour sa copie public/documents et les données intégrées concernées avant de reconstruire.
+
+Les projets v2 contiennent source, réglages, notes, profil sonore et carnet. L’import contrôle leur cohérence. Les projets v1 restent importables avec leur profil sonore historique ; le triangle historique est une approximation harmonique, pas une copie bit à bit de l’ancien WebAudio. L’import Lab conserve le JSON d’origine et explique l’adaptation du timbre. SHA-256 détecte des incohérences ; il n’authentifie pas une source externe.
+
+Le lecteur synthétise à la fréquence d’échantillonnage réelle du contexte audio ; le WAV est mono PCM 48 kHz, 16 bits. Le calcul par note est commun, mais la sortie analogique dépend du navigateur, du matériel et de la pièce. Aucun effet biologique n’est déduit d’une correspondance musicale.
+
+Consulter ../LIRE-MOI.txt pour la portée scientifique et les limites ; ../verification/CONTROLES.txt pour les vérifications réalisées.

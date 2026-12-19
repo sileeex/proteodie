@@ -1,0 +1,16 @@
+dist
+node_modules
+tests
+data
+public/documents/conversation.txt
+public/documents/export-chat-source.json
+public/documents/message-pere.opus
+public/documents/message-pere-transcription.txt
+public/documents/Proteodies Article Nexus(1).pdf
+public/documents/MT2.mp3
+public/documents/432(2).mp3
+public/documents/528(2).mp3
+public/documents/432_528(2).mp3
+public/documents/Proteodie_Lab_4_3.html
+*.command
+*.bat

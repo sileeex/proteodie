@@ -1,0 +1,12 @@
+APICULTURE — NOTE SCIENTIFIQUE
+Vérification ciblée : 3 octobre 2026
+
+Conclusion : aucune étude expérimentale de protéodie de Sternheimer sur Apis mellifera ou Varroa destructor n'a été repérée par les requêtes documentées dans le fichier JSON. Ce constat n'est pas une preuve exhaustive d'absence. Un reportage de 2018 évoquait un travail avec une apicultrice contre un virus associé à Varroa, sans protocole ni résultat contrôlé publié.
+
+La rubrique peut être riche sans promettre d'efficacité : vitellogénine et immunité, Varroa/DWV, pollen et stress nutritionnel, communication vibratoire des abeilles, vibrations de Varroa. Douze publications primaires sont résumées dans le JSON avec leur DOI, modèle testé, résultat et limite. Quatre séquences Apis mellifera sont repérées par accession : Vg Q868N5, MRJP1 O18330, defensin-2 Q5MQL3 et apidaecin Q06602. Les deux dernières demandent une précaution de séquence (preuve transcript uniquement pour defensin-2; fragment/précurseur pour apidaecin).
+
+Point crucial : sonifier des acides aminés fournit un objet sonore. Les études qui mesurent la perception des sons ou des vibrations chez l'abeille ne démontrent pas qu'une mélodie de protéine module sa synthèse. Un essai préliminaire d'ultrasons rapporte une chute d'acariens dans certaines ruches après 30 minutes; il ne valide ni un traitement durable ni une protéodie.
+
+Formulation possible dans l'application : « Écoutez une représentation sonore de protéines de l'abeille et découvrez les études sur leurs fonctions. L'effet de ces sons sur la santé des abeilles ou sur Varroa n'est pas démontré. »
+
+Sources et méthode détaillées : apiculture-sources.json.
